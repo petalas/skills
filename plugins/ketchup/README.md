@@ -1,6 +1,6 @@
 # ketchup
 
-Catch the user up on what changed in this chat since their last message, in a few plain sentences and small visuals. Give each action item just enough context to make the call.
+Catch the user up on what changed in this chat since their last message, in plain words and small visuals. List every item waiting on them with what they need to decide it from the reply alone.
 
 ## Install
 

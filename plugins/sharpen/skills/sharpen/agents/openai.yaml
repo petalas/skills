@@ -1,6 +1,6 @@
 interface:
   display_name: "sharpen"
-  short_description: "Sharpen a task before starting: the expert approach, what the user is really after, and the right level of specification."
+  short_description: "Make a task deeper, not bigger, then rewrite the prompt."
   default_prompt: "Use $sharpen for this task."
 
 policy:

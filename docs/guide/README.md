@@ -12,7 +12,7 @@ Internal agents may coordinate and message each other. They do not message other
 2. [Understand the code](./02-understand.md). Start with a read-only investigation, trace current behavior, recover history, and rebuild context before editing.
 3. [Design the change](./03-design.md). Choose boundaries, compare candidates, prototype instead of debating, write the README first for shared code, and plan after the design settles.
 4. [Build the change](./04-build.md). Reproduce defects, diagnose runtime symptoms and traces, preserve behavior during refactors, and keep the diff small.
-5. [Verify the result](./05-verify.md). Check the real artifact, vet measured numbers with `benchmark-checklist`, and build a verification skill agents can run.
+5. [Verify the result](./05-verify.md). Check the real artifact, vet measured numbers with `benchmark-checklist`, build a verification skill agents can run, and formally verify what tests rarely reach.
 6. [Run long work safely](./06-long-running-work.md). Earn trust before the loop, use a finish predicate, isolated state, and a local decision trail, pause safely, and catch up with `ketchup`.
 7. [Steer with principles](./07-principles.md). Use the principle names as compact corrections during a task.
 8. [Copy practical recipes](./08-recipes-and-pitfalls.md). Start from working prompts, including `correct` for repeated mistakes, and avoid common failure modes.
@@ -31,6 +31,6 @@ That is enough for `engineering-mode` to select a bug-fix workflow. It is also e
 
 ## Provenance
 
-This guide adapts the pstack guide at commit `101b274dd991f694e1f7024be2157e5f3adf07de` for host-neutral solo development. The adaptation removes team communication, remote review, shipping, and host-specific instructions. See [the third-party notice](./THIRD_PARTY_NOTICES.md) for source paths and the MIT license.
+This guide adapts the pstack guide at commit `4dd1d05818d19792e7cd6e818f1667f95f7e1dbe` for host-neutral solo development. The adaptation removes team communication, remote review, shipping, and host-specific instructions. See [the third-party notice](./THIRD_PARTY_NOTICES.md) for source paths and the MIT license.
 
 Next: [Start from the outcome](./01-entry-point.md).

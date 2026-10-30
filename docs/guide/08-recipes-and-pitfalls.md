@@ -18,13 +18,13 @@ Read this report. Restate the underlying issue in your own words, in plain langu
 
 A misreading shows up in the restatement, where it costs one message to correct. Keep your own theory to yourself until the agent has stated its own. [`in-your-own-words`](../../plugins/in-your-own-words/README.md) does the same on request when it is installed.
 
-## Sharpen a task before it starts
+## Sharpen a prompt before you send it
 
 ```text
-Use sharpen, then migrate the settings page to the new form library.
+Use sharpen: migrate the settings page to the new form library.
 ```
 
-[`sharpen`](../../plugins/sharpen/README.md) asks how an expert would approach the task, what you are really after, and whether the task is over- or underspecified. It keeps one outside check that the result is right, then does the work. It does not hand back a rewritten prompt.
+[`sharpen`](../../plugins/sharpen/README.md) makes the task deeper, not bigger. It names what a top professional would do that you did not ask for, the rawest material they would start from, their methods and tools, and what other than you or the agent would show the result is right. Then it rewrites your prompt to ask for exactly that and stops. Read the rewrite, keep the choices that are yours, and send it.
 
 ## Investigate before fixing
 
@@ -136,13 +136,13 @@ Use bro to restate the last explanation in plain language. Keep the technical fa
 - **Using a duration as done.** "Work for four hours" cannot pass or fail. Give the run a predicate.
 - **Leading with your theory of the cause.** The agent searches wherever you pointed. Ask it to restate the problem first, then share your hunch.
 - **Taking the first design.** One attempt locks in the first shape the model thought of. Ask for prototypes or `architect`, and pick from evidence.
-- **Polishing an abstract plan.** Adversarial review of a plan with no code behind it invents risks that will never happen. Settle the open questions with prototypes, then review what got built.
+- **Polishing an abstract plan.** `adversarial-review` drops every finding a run does not prove, so a plan with no code behind it gives the adversaries little to break. Settle the open questions with prototypes, then review what got built.
 - **Looping before you trust the loop.** A loop that cannot verify its own work only makes unchecked work faster. Get the verification skill working first.
 - **Trusting an unvetted number.** A warm cache or a skipped code path can fake a speedup. Run `benchmark-checklist` before the number goes anywhere.
 - **Correcting the same mistake by hand.** A correction in chat helps one run. `correct` fixes the repository so no later run repeats it.
 - **Letting parallel writers share a tree.** Give them disjoint files, worktrees, branches, or temporary directories.
 - **Using `arena` for coverage.** `arena` compares candidates for one artifact. `swarm` partitions work and aggregates results.
-- **Accepting review findings by vote.** Check every finding against source and the task's specification.
+- **Accepting review findings by vote.** Keep a finding when rerunning its proof shows a failure that breaks the intent, and check it against the task's specification.
 - **Reporting success from a proxy.** A build, typecheck, or unit suite may be necessary. Run the changed behavior too.
 - **Treating read access as write authority.** An agent may inspect an issue or log placed in scope. It may not reply, mutate, or contact a person.
 - **Using signed-in communication tools.** Availability and authentication do not grant permission. Keep drafts local for the user.

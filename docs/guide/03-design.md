@@ -37,10 +37,10 @@ Use `swarm` when each worker owns a distinct slice or race arm. The parent must 
 ## Pressure-test with `adversarial-review`
 
 ```text
-Use adversarial-review on this design. Stay read-only. Look for invariant violations, migration gaps, and behavior regressions. Ignore style preferences unless they create a concrete cost.
+Use adversarial-review on this change. Try to break its invariants, migrations, and existing behavior. Keep only findings a run proves.
 ```
 
-Independent criticism is useful before a costly commitment and after a risky implementation. A finding matters because source evidence supports it, not because several agents repeated it.
+`adversarial-review` gives the change and its intent to independent adversaries, each working in its own copy of the code, and each tries to break it with a run against the real code. A finding survives only when rerunning its command shows a failure that breaks the intent. The report lists every verified finding with the adversaries that found it, then what each adversary dropped and why. It never edits your checkout or applies a fix.
 
 ## Prototype instead of debating
 
@@ -58,7 +58,7 @@ The same idea scales up to a real design. Pair `architect` with prototypes and k
 Use engineering-mode. We need rate limiting for external webhooks. Use architect first, and answer open questions with prototypes. Let me review before proceeding.
 ```
 
-Do not spend reviewers on an abstract plan. Point `adversarial-review` at a plan with no code behind it and the reviewers invent risks and edge cases that will never happen. Let prototypes settle the questions, then review what got built.
+Do not spend adversaries on an abstract plan. `adversarial-review` drops every finding a run does not prove, so a plan with no code behind it gives them little to break. Let prototypes settle the questions, then review what got built.
 
 ## Write the README first for shared code
 

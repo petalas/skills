@@ -1,6 +1,6 @@
 # adversarial-review
 
-Run independent read-only reviewers against the same code and intent, then apply lead judgment to surface high-confidence blind spots without changing the code.
+Send independent adversaries to break a change or design, keep only findings proven by a run, and report them without changing the code.
 
 ## Install
 

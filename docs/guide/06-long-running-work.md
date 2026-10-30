@@ -63,7 +63,9 @@ When you come back to a long session, ask for a short catch-up before you read t
 Use ketchup to tell me what changed since my last message and what needs me.
 ```
 
-[`ketchup`](../../plugins/ketchup/README.md) stays read-only. It sums up what changed for you in a few plain sentences, shows the screenshots or diagrams the work produced, and lists the decisions only you can make, each with a recommendation. It reads the state of the work it reports on and never posts anything. Use the decision trail when you need the evidence behind a line.
+[`ketchup`](../../plugins/ketchup/README.md) stays read-only. It tells you in plain words what changed since your last message, shows the screenshots or diagrams the work produced, then lists every call waiting on you, such as a merge, an approval, or a choice between options, with its pick, the evidence, and the risk, so you can decide from the reply alone. It reads the state of the work it reports on and never posts anything. Use the decision trail when you need the evidence behind a line.
+
+To watch the catch-up instead, use [`ketchup-video`](../../plugins/ketchup-video/README.md). It shows what happened in a short subtitled video of slides, rendered outside the repository, and lists the calls waiting on you as text under it.
 
 The autonomous run playbook in `engineering-mode` uses the same catch-up at its scheduled checks when `ketchup` is installed, and reports only what changed since the last check.
 

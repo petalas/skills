@@ -1,0 +1,27 @@
+{
+  "name": "ketchup-video",
+  "version": "0.1.0",
+  "description": "Catch the user up like ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it.",
+  "author": {
+    "name": "Nick Petalas",
+    "email": "webmasternikos@gmail.com",
+    "url": "https://github.com/petalas"
+  },
+  "homepage": "https://github.com/petalas/skills",
+  "repository": "https://github.com/petalas/skills",
+  "bugs": "https://github.com/petalas/skills/issues",
+  "license": "MIT",
+  "keywords": ["agent-skill", "solo-developer", "ketchup-video"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ketchup-video",
+    "shortDescription": "Catch the user up like ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it.",
+    "longDescription": "Catch the user up like ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it.",
+    "developerName": "Nick Petalas",
+    "category": "Coding",
+    "capabilities": ["Interactive"],
+    "defaultPrompt": ["Use $ketchup-video for this task."],
+    "brandColor": "#475569",
+    "screenshots": []
+  }
+}

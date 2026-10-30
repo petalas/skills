@@ -1,6 +1,6 @@
 ---
 name: reflect
-version: 0.4.0
+version: 0.5.0
 disable-model-invocation: true
 description: Review the active session through independent lenses and propose durable skill improvements for user approval.
 ---
@@ -44,6 +44,8 @@ Spot-check every accepted citation. Move anything that a lint rule, script, sche
 ## 4. Ask before editing
 
 Present the full Accepted, Rejected, and Backlog sections to the user. Wait for explicit approval of the rows to apply. Reflection never files an issue, posts a message, or updates a remote tracker. Report backlog suggestions locally so the user can route them.
+
+Never edit a skill inside a host's installed-plugin cache or package store, because an update overwrites the edit. Before approval, show each row's destination: the source checkout that owns the skill, or a project or user skill directory the host loads. After approval, edit there. When the skill exists only in the cache, copy its folder to that destination first and edit the copy.
 
 For approved rows:
 

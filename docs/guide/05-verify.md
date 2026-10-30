@@ -83,6 +83,26 @@ Apps change and feature maps rot, so run it regularly. If the host offers a sche
 
 Verification drivers must use local fixtures, fake accounts, or local sinks. They must not send email, chat, notifications, review comments, or other human-directed messages. The ban applies even when a real account is signed in.
 
+## Prove a property with a formal verification skill
+
+Tests check the cases someone thought to write. A formal verification skill checks one key property of your code, such as "a job never runs twice at once", in every case within a stated scope. Use it where your code has concurrency, retries, a state machine, or a parser, a bug is costly, and tests rarely reach the case that breaks it.
+
+```text
+Use create-formal-verification-skill on the job lease and retry logic. A job must never run twice at once.
+```
+
+[`create-formal-verification-skill`](../../plugins/create-formal-verification-skill/README.md) picks the target from the code when you name none: a promise where a break harms users and tests rarely reach the failing case. It picks the tool that answers the question at the lowest cost, with TLA+ as the default for ordering bugs. It shows each property failing on a broken variant of the code, reports a property the current code already breaks as a finding instead of weakening it, and leaves a project-local skill the next agent can run on every relevant change.
+
+The generated skill records which code each check covers and the commit where the check last matched it. Merges and refactors that skip the skill can leave the check passing on a description of code that no longer exists. After them, use [`maintain-formal-verification-skill`](../../plugins/maintain-formal-verification-skill/README.md). It updates the verification from the code, reruns it, shows that each updated check can still fail, and says whether each failure is drift in the verification or a bug in the code.
+
+## Show the behavior as a statechart
+
+```text
+Use statechart to show what the user sees when they edit a note offline.
+```
+
+[`statechart`](../../plugins/statechart/README.md) checks a TLA+ model with TLC and draws a Mermaid statechart of what the user sees, so the picture and the checked model cannot drift apart. Your rules, such as "you never see Synced while you're offline", become invariants. The chart marks each state that breaks a rule, and the report gives the shortest path to it in plain words. When the model describes code, the agent replays each bug path against the real code before it hands the chart to you.
+
 ## Hand back evidence, not ceremony
 
 A useful verification report contains:

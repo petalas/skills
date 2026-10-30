@@ -1,0 +1,27 @@
+{
+  "name": "maintain-formal-verification-skill",
+  "version": "0.1.0",
+  "description": "Bring a project's formal verification back in line with the code after the code changes: find the commits that touched verified code, update the model, harness, or properties to describe the code as it is now, rerun, and say whether each failure is drift in the verification or a bug in the code. Use for \"is the model still true to the code\", or after merges and refactors that touched verified code without rechecking it.",
+  "author": {
+    "name": "Nick Petalas",
+    "email": "webmasternikos@gmail.com",
+    "url": "https://github.com/petalas"
+  },
+  "homepage": "https://github.com/petalas/skills",
+  "repository": "https://github.com/petalas/skills",
+  "bugs": "https://github.com/petalas/skills/issues",
+  "license": "MIT",
+  "keywords": ["agent-skill", "solo-developer", "maintain-formal-verification-skill"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "maintain-formal-verification-skill",
+    "shortDescription": "Bring a project's formal verification back in line with the code after the code changes: find the commits that touched verified code, update the model, harness, or properties to describe the code as it is now, rerun, and say whether each failure is drift in the verification or a bug in the code. Use for \"is the model still true to the code\", or after merges and refactors that touched verified code without rechecking it.",
+    "longDescription": "Bring a project's formal verification back in line with the code after the code changes: find the commits that touched verified code, update the model, harness, or properties to describe the code as it is now, rerun, and say whether each failure is drift in the verification or a bug in the code. Use for \"is the model still true to the code\", or after merges and refactors that touched verified code without rechecking it.",
+    "developerName": "Nick Petalas",
+    "category": "Coding",
+    "capabilities": ["Interactive"],
+    "defaultPrompt": ["Use $maintain-formal-verification-skill for this task."],
+    "brandColor": "#475569",
+    "screenshots": []
+  }
+}

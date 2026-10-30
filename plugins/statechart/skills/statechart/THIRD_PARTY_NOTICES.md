@@ -1,0 +1,63 @@
+# Third-party notices
+
+## pstack
+
+This skill includes material copied or adapted from pstack.
+
+- Repository: https://github.com/cursor/plugins
+- Source commit: 4dd1d05818d19792e7cd6e818f1667f95f7e1dbe
+- Source subtree: https://github.com/cursor/plugins/tree/4dd1d05818d19792e7cd6e818f1667f95f7e1dbe/pstack
+- Source-to-installed-file mappings:
+
+- `skills/statechart/SKILL.md` -> `SKILL.md` (modified)
+- `skills/statechart/references/render.md` -> `references/render.md` (modified)
+- `skills/statechart/scripts/backends/cfg.ts` -> `scripts/backends/cfg.ts` (modified)
+- `skills/statechart/scripts/backends/mermaid.ts` -> `scripts/backends/mermaid.ts` (modified)
+- `skills/statechart/scripts/backends/plain-text.ts` -> `scripts/backends/plain-text.ts` (modified)
+- `skills/statechart/scripts/backends/report.ts` -> `scripts/backends/report.ts` (modified)
+- `skills/statechart/scripts/frontends/config.ts` -> `scripts/frontends/config.ts` (modified)
+- `skills/statechart/scripts/frontends/dot.ts` -> `scripts/frontends/dot.ts` (modified)
+- `skills/statechart/scripts/frontends/marks.ts` -> `scripts/frontends/marks.ts` (modified)
+- `skills/statechart/scripts/frontends/messages.ts` -> `scripts/frontends/messages.ts` (modified)
+- `skills/statechart/scripts/frontends/spec.ts` -> `scripts/frontends/spec.ts` (modified)
+- `skills/statechart/scripts/frontends/trace.ts` -> `scripts/frontends/trace.ts` (unchanged)
+- `skills/statechart/scripts/frontends/value.ts` -> `scripts/frontends/value.ts` (modified)
+- `skills/statechart/scripts/frontends/verdict.ts` -> `scripts/frontends/verdict.ts` (modified)
+- `skills/statechart/scripts/frontends/view.ts` -> `scripts/frontends/view.ts` (modified)
+- `skills/statechart/scripts/ir.ts` -> `scripts/ir.ts` (modified)
+- `skills/statechart/scripts/passes/annotate.ts` -> `scripts/passes/annotate.ts` (modified)
+- `skills/statechart/scripts/passes/label.ts` -> `scripts/passes/label.ts` (modified)
+- `skills/statechart/scripts/passes/lift.ts` -> `scripts/passes/lift.ts` (modified)
+- `skills/statechart/scripts/passes/loop-check.ts` -> `scripts/passes/loop-check.ts` (modified)
+- `skills/statechart/scripts/passes/paths.ts` -> `scripts/passes/paths.ts` (modified)
+- `skills/statechart/scripts/passes/reach.ts` -> `scripts/passes/reach.ts` (modified)
+- `skills/statechart/scripts/passes/region-check.ts` -> `scripts/passes/region-check.ts` (modified)
+- `skills/statechart/scripts/passes/regions.ts` -> `scripts/passes/regions.ts` (modified)
+- `skills/statechart/scripts/pipeline.ts` -> `scripts/pipeline.ts` (modified)
+- `skills/statechart/scripts/run.ts` -> `scripts/run.ts` (modified)
+- `skills/statechart/scripts/statechart` -> `scripts/statechart` (unchanged)
+- `skills/statechart/scripts/statechart.ts` -> `scripts/statechart.ts` (modified)
+- `skills/statechart/scripts/tsconfig.json` -> `scripts/tsconfig.json` (unchanged)
+- `skills/statechart/scripts/worker.ts` -> `scripts/worker.ts` (modified)
+
+MIT License
+
+Copyright (c) 2026 Lauren Tan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

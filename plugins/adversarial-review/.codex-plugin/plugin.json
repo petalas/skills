@@ -1,7 +1,7 @@
 {
   "name": "adversarial-review",
-  "version": "0.3.1",
-  "description": "Run independent read-only reviewers against the same code and intent, then apply lead judgment to surface high-confidence blind spots without changing the code.",
+  "version": "0.4.0",
+  "description": "Send independent adversaries to break a change or design, keep only findings proven by a run, and report them without changing the code.",
   "author": {
     "name": "Nick Petalas",
     "email": "webmasternikos@gmail.com",
@@ -16,7 +16,7 @@
   "interface": {
     "displayName": "adversarial-review",
     "shortDescription": "Run independent read-only reviewers and apply lead judgment to their findings.",
-    "longDescription": "Run independent read-only reviewers against the same code and intent, then apply lead judgment to surface high-confidence blind spots without changing the code.",
+    "longDescription": "Send independent adversaries to break a change or design, keep only findings proven by a run, and report them without changing the code.",
     "developerName": "Nick Petalas",
     "category": "Coding",
     "capabilities": ["Interactive"],

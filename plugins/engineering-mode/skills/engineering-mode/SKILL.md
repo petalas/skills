@@ -1,6 +1,6 @@
 ---
 name: engineering-mode
-version: 0.6.1
+version: 0.7.0
 description: "Use when starting a software task that needs rigor: a bug, feature, refactor, investigation, performance issue, or any multi-step change to code that will be kept. Picks one playbook, routes to the matching principle skills and power-of-ten, and proves the result on the real artifact. Skip for casual questions, throwaway scripts, or when the user opts out."
 ---
 
@@ -65,7 +65,7 @@ Leaf skills are installed beside this skill and are user-only; do not try to inv
 - **Fix Root Causes** (`principle-fix-root-causes`). Apply when debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the state it handles is legitimate.
 - **Sequence Work into Verifiable Units** (`principle-sequence-verifiable-units`). Apply to multi-step work such as sweeps, migrations, and runs of similar edits. Break work into small units that each end in a verifiable state, check each before the next, and order authorized delivery so the sequence proves itself.
 - **Test Behavior, Not Implementation** (`principle-test-behavior-not-implementation`). Apply when you write, change, or keep a test. Assert what the code's users can observe, so that the test fails when that behavior breaks and keeps passing when only the internals change.
-- **Explain the Number** (`principle-explain-the-number`). Apply before you trust, report, or act on a number you measured: a speedup, a regression, a throughput, a latency, or an eval result. Find what limits it, and rule out that it measured something other than the work you think.
+- **Explain the Number** (`principle-explain-the-number`). Apply before you measure, and before you trust, report, or act on a number you measured: a speedup, a regression, a throughput, a latency, or an eval result. Find what limits it, and rule out that it measured something other than the work you think.
 - **Benchmark checklist** (`benchmark-checklist`). Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when you run a benchmark or report a speedup or regression you measured.
 
 **Delegation**
@@ -130,7 +130,7 @@ Use `auditable-run` for a large execution task that needs a custom workflow afte
 
 The agent that loaded this skill runs the playbook. Delegate steps, never the playbook itself.
 
-Use available internal subagent capabilities, not host-specific task names or flags. Choose roles by need. Bulk reading, competing designs, implementation, and independent review are different jobs. Run independent work concurrently when capacity allows. Keep file pointers in prompts and avoid pasting large source blocks. When a child must apply a principle leaf or another user-only sibling skill, put the absolute path of that skill's `SKILL.md` in the child prompt. A child's skill catalog can hide user-only skills.
+Use available internal subagent capabilities, not host-specific task names or flags. Choose roles by need. Bulk reading, competing designs, implementation, and independent review are different jobs. Run independent work concurrently when capacity allows. When the host can run subagents in the background, spawn, steer, and resume them there, so a foreground call does not hold your turn while other reports wait. Keep file pointers in prompts and avoid pasting large source blocks. When a child must apply a principle leaf or another user-only sibling skill, put the absolute path of that skill's `SKILL.md` in the child prompt. A child's skill catalog can hide user-only skills.
 
 Give new work to a fresh subagent by default. This covers a fix round, a follow-up, a retry, and the next queue item. The fresh brief consolidates the original brief, every later directive, and the prior agent's report, branch, and worktree. Resume or message an existing agent only when the new work needs state that lives in that agent and is costly to move: its checkout, its uncommitted changes, or a process it still runs, such as a dev server or simulator. A stop or hold order to a running agent is not reuse. Chained resumes can drop directives, so review the artifact instead of trusting a resumed agent's "done" summary.
 

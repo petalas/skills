@@ -1,6 +1,6 @@
 interface:
   display_name: "adversarial-review"
-  short_description: "Run independent read-only reviewers and apply lead judgment."
+  short_description: "Break a change with independent adversaries and keep only proven findings."
   default_prompt: "Use $adversarial-review for this task."
 
 policy:

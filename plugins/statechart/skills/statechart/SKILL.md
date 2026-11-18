@@ -1,6 +1,6 @@
 ---
 name: statechart
-version: 0.1.0
+version: 0.2.0
 disable-model-invocation: true
 description: "Check a TLA+ model of a system that moves between states, such as a product flow, a protocol, or a service, and draw it as a Mermaid statechart. The report gives the shortest path to each state that breaks a rule. Use to show a bug as a path through states."
 ---

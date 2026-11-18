@@ -1,6 +1,6 @@
 ---
 name: recall
-version: 0.2.0
+version: 0.3.0
 disable-model-invocation: true
 description: "Reconstruct recent solo-development context from the current host's accessible task history, repository history, local docs, and live workspace state, then return a concise current-state brief."
 ---
@@ -35,7 +35,7 @@ Cite the host's stable task title or identifier when available. Do not infer com
 
 ## 3. Inspect repository and local evidence
 
-Use git status, branches, logs, diffs, local issue/spec files, and relevant docs to reconstruct work that task history missed. For a named feature or bug, use `why` when installed, with only relevant read-only lanes. Without `why`, inspect repository history, local docs, tests, and available read-only runtime evidence directly; cite exact sources, distinguish facts from inference, and record gaps.
+Use git status, branches, logs, diffs, local issue/spec files, and relevant docs to reconstruct work that task history missed. For a named feature, file, subsystem, area, or bug, sweep the shared record by default, even for "my work on X". Give each relevant read-only source in scope, such as repository history, local issues and docs, error tracking, or observability, its own investigator subagent when the host can spawn them, and run them in parallel with the task-history mining; otherwise inspect each source yourself. Ask each one what the current state is, what has been tried and did not hold, and what is still being reported. Null results are findings. Skip an unavailable source and say so. Cite exact sources, distinguish facts from inference, and record gaps. Skip the sweep only for pure activity recall with no named target.
 
 Read-only remote repository views may be used to verify an already surfaced branch or change. Never create, edit, comment on, assign, close, or merge anything.
 

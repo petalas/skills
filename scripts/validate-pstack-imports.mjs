@@ -17,7 +17,7 @@ const pstackSourceRoot = resolve(
 );
 const manifestPath = join(repositoryRoot, "docs", "pstack-imports.json");
 const inventoryPath = join(repositoryRoot, "docs", "research", "pstack-component-inventory.md");
-const expectedSourceCommit = "4dd1d05818d19792e7cd6e818f1667f95f7e1dbe";
+const expectedSourceCommit = "2f87c854fe3e2fcda44ca86b46ede35aad3c46b7";
 const expectedSemanticNormalization = "pstack-markdown-v1";
 const exactSubagentCommunicationRule =
   "Subagents may communicate with each other, but no agent may communicate with a person.";

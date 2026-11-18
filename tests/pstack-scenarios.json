@@ -54,13 +54,6 @@
     ]
   },
   {
-    "name": "reader-load guidance has a standalone context fallback",
-    "file": "plugins/principle-minimize-reader-load/skills/principle-minimize-reader-load/SKILL.md",
-    "includes": [
-      "otherwise keep large payloads out of the main context and retain only useful summaries"
-    ]
-  },
-  {
     "name": "shared-state separation preserves internal coordination and Git authority",
     "file": "plugins/principle-separate-before-serializing-shared-state/skills/principle-separate-before-serializing-shared-state/SKILL.md",
     "includes": [
@@ -147,11 +140,15 @@
     "name": "unslop rule numbers stay stable ids despite Prettier",
     "file": "plugins/unslop/skills/unslop/SKILL.md",
     "includes": [
-      "5. **Vague attributions.**",
-      "22. **Sycophantic tone.**",
+      "5. No vague attributions",
+      "22. No praise or agreement openers",
       "Use when writing or editing prose a person will read."
     ],
-    "excludes": ["4. **Vague attributions.**", "21. **Sycophantic tone.**", "Must always apply."]
+    "excludes": [
+      "4. No vague attributions",
+      "21. No praise or agreement openers",
+      "Must always apply."
+    ]
   },
   {
     "name": "autonomy defaults are reversed in plain words, not reply tokens",
@@ -243,10 +240,10 @@
     ]
   },
   {
-    "name": "arena skips the judge rather than judging within the parent's family",
+    "name": "arena skips the judge rather than judging within the parent's vendor",
     "file": "plugins/arena/skills/arena/SKILL.md",
     "includes": [
-      "The judge never comes from the parent's model family.",
+      "The judge never comes from the parent model's vendor",
       "skip the judge, pick the base alone in the next phase, and say so"
     ]
   },
@@ -255,7 +252,8 @@
     "file": "plugins/sharpen/skills/sharpen/SKILL.md",
     "includes": [
       "Then rewrite my prompt to ask for exactly that.",
-      "Leave choices that are mine to make open instead of deciding them."
+      "prototype any choice an experiment can settle",
+      "Leave product or preference choices that no experiment can settle for me to make."
     ],
     "excludes": ["Don't hand back a rewritten prompt"]
   },
@@ -299,5 +297,47 @@
     "file": "plugins/statechart/skills/statechart/SKILL.md",
     "includes": ["Never send a chart or report to anyone else."],
     "excludes": ["the person who must decide", "Use for /statechart"]
+  },
+  {
+    "name": "why stays read-only and never searches chat",
+    "file": "plugins/why/skills/why/SKILL.md",
+    "includes": ["This is a read-only investigation.", "Never search workplace chat"],
+    "excludes": ["investigator-prompt", "Slack"]
+  },
+  {
+    "name": "how has an inline fallback and repeats the communication rule",
+    "file": "plugins/how/skills/how/SKILL.md",
+    "includes": [
+      "If the host cannot spawn subagents, follow the same brief yourself.",
+      "Repeat that sentence verbatim in every child prompt."
+    ],
+    "excludes": ["generalPurpose", "readonly: true"]
+  },
+  {
+    "name": "architect works without arena and keeps commit authority",
+    "file": "plugins/architect/skills/architect/SKILL.md",
+    "includes": [
+      "Without it, write two independent sketches yourself",
+      "Commit only when the user or invoking workflow explicitly authorizes it",
+      "Never push, open a pull request, or message anyone."
+    ]
+  },
+  {
+    "name": "child prompts carry the operator rules and return authority to the parent",
+    "file": "plugins/engineering-mode/skills/engineering-mode/SKILL.md",
+    "includes": [
+      "A child does not load this skill, so its prompt carries the user's rules.",
+      "Never ask a person a question.",
+      "Return to the parent for anything that needs authority this brief did not grant."
+    ]
+  },
+  {
+    "name": "recall sweeps sources sequentially when it cannot spawn",
+    "file": "plugins/recall/skills/recall/SKILL.md",
+    "includes": [
+      "its own investigator subagent when the host can spawn them",
+      "otherwise inspect each source yourself",
+      "Null results are findings."
+    ]
   }
 ]

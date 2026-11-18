@@ -1,6 +1,6 @@
 # architect
 
-Design non-trivial code from caller usage, types, signatures, and module boundaries before implementation, then implement against the chosen sketch when requested.
+Design non-trivial code from types, signatures, and module boundaries before implementation, then implement against the chosen sketch when requested.
 
 ## Install
 

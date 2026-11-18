@@ -18,7 +18,7 @@ import {
   tupleKey,
   type Vars,
   type View,
-  type Walk
+  type Walk,
 } from "../ir.ts";
 
 const isLabel = (l: unknown): l is string =>
@@ -27,7 +27,7 @@ const isLabel = (l: unknown): l is string =>
 const shapeOf = (shape: unknown, vars: Vars): Shape => {
   function fail(): never {
     throw new Error(
-      `The view's state() returned ${JSON.stringify(shape) ?? "undefined"} for the state ${stateText(vars)}. Return a string, an array of strings, or an object of those.`
+      `The view's state() returned ${JSON.stringify(shape) ?? "undefined"} for the state ${stateText(vars)}. Return a string, an array of strings, or an object of those.`,
     );
   }
   const path = (p: unknown) => {
@@ -49,7 +49,7 @@ const stepOf = (view: View) => (action: string, from: Vars, to: Vars) => {
   const label = (view.step ?? ((a: string) => a))(action, from, to);
   if (label === null || isLabel(label)) return label;
   throw new Error(
-    `The view's step() returned ${JSON.stringify(label) ?? "undefined"} for the step ${action}.`
+    `The view's step() returned ${JSON.stringify(label) ?? "undefined"} for the step ${action}.`,
   );
 };
 
@@ -57,12 +57,12 @@ function unlabeled(
   action: string,
   before: Vars,
   after: Vars,
-  bug: { rule: Rule; loop?: number }
+  bug: { rule: Rule; loop?: number },
 ): never {
   const changed: string[] = [];
   for (const k of Object.keys(after)) if (key(before[k]) !== key(after[k])) changed.push(k);
   throw new Error(
-    `The view's step() returned null for the step ${action} that changes ${changed.join(", ") || "nothing"}. It is on the path to the ${bug.rule.name} bug${bug.loop === undefined ? "" : " or leaves its loop"}, so label it.`
+    `The view's step() returned null for the step ${action} that changes ${changed.join(", ") || "nothing"}. It is on the path to the ${bug.rule.name} bug${bug.loop === undefined ? "" : " or leaves its loop"}, so label it.`,
   );
 }
 
@@ -78,7 +78,7 @@ export function ask(graph: Graph, { states: tla, nameOf, from, to }: Walk, view:
   for (let i = 0; i < n; i++)
     if (tupleKey(Object.keys(shapes[i])) !== regionsKey)
       throw new Error(
-        `The view's state() returned the regions ${names.join(", ")} for one state and ${Object.keys(shapes[i]).join(", ")} for the state ${stateText(tla[i].vars)}. Return the same regions for every state.`
+        `The view's state() returned the regions ${names.join(", ")} for one state and ${Object.keys(shapes[i]).join(", ")} for the state ${stateText(tla[i].vars)}. Return the same regions for every state.`,
       );
   const step = stepOf(view);
   const labels = new Array<string | Hidden>(m);
@@ -98,7 +98,7 @@ export function ask(graph: Graph, { states: tla, nameOf, from, to }: Walk, view:
 
 export function asParents(
   { states: tla }: Walk,
-  { names, shapes, labels, group }: Answers
+  { names, shapes, labels, group }: Answers,
 ): Answers {
   const parents = new Array<Shape>(shapes.length);
   for (let i = 0; i < shapes.length; i++) {
@@ -114,7 +114,7 @@ export function labelGraph(
   { index, from, to, action }: Walk,
   answers: Answers,
   rank: Int32Array,
-  found: Bug[]
+  found: Bug[],
 ): Labels {
   const { names, shapes, labels: stepLabels } = answers;
   const n = shapes.length;
@@ -214,7 +214,7 @@ export function labelGraph(
     }
     const sets = [...entry.sets];
     notes.push(
-      `The step ${text} changes ${sets.length > 1 ? `${sets.join(", or ")},` : sets[0]} at the same time.`
+      `The step ${text} changes ${sets.length > 1 ? `${sets.join(", or ")},` : sets[0]} at the same time.`,
     );
   }
   return {
@@ -227,7 +227,7 @@ export function labelGraph(
     pathStepIndex,
     pathSteps,
     together,
-    notes
+    notes,
   };
 }
 
@@ -237,7 +237,7 @@ function tell<Id, B extends Told<Id>>(
   states: ReadonlyMap<Id, { vars: Vars }>,
   found: B[],
   shapeAt: (id: Id) => Shape,
-  labelAt: (bug: B, k: number, from: Id) => string | Hidden
+  labelAt: (bug: B, k: number, from: Id) => string | Hidden,
 ) {
   const vars = (id: Id) => must(states, id).vars;
   const stories = new Map<B, Story>();
@@ -259,11 +259,11 @@ export const storiesOf = (
   graph: Graph,
   found: Bug[],
   { index }: Walk,
-  { shapes, drawnLabels, pathStepIndex }: Labels
+  { shapes, drawnLabels, pathStepIndex }: Labels,
 ) =>
   tell(
     graph.states,
     found,
     (id) => shapes[must(index, id)],
-    (bug, k) => drawnLabels[must(pathStepIndex, bug.path[k].step)]
+    (bug, k) => drawnLabels[must(pathStepIndex, bug.path[k].step)],
   );

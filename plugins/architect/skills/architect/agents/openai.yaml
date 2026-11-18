@@ -1,6 +1,6 @@
 interface:
   display_name: "architect"
-  short_description: "Design non-trivial code from usage and module boundaries."
+  short_description: "Design non-trivial code from types and module boundaries."
   default_prompt: "Use $architect for this task."
 
 policy:

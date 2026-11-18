@@ -11,7 +11,7 @@ const pluginsRoot = resolve(repositoryRoot, "plugins");
 const sourceRoot = resolve(
   process.env.PSTACK_SOURCE_ROOT ?? resolve(repositoryRoot, "..", "plugins", "pstack")
 );
-const approvedSourceCommit = "4dd1d05818d19792e7cd6e818f1667f95f7e1dbe";
+const approvedSourceCommit = "2f87c854fe3e2fcda44ca86b46ede35aad3c46b7";
 const importsManifest = JSON.parse(
   readFileSync(join(repositoryRoot, "docs", "pstack-imports.json"), "utf8")
 );

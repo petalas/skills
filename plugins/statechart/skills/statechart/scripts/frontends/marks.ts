@@ -73,7 +73,7 @@ export function* readMarks(messages: Iterable<Part>, tag: string): Generator<Mar
   }
   if (chunk)
     throw new Error(
-      `TLC's output ends inside a marked state, so the command cannot tell which rules it breaks:\n${chunk.slice(0, 2000)}`
+      `TLC's output ends inside a marked state, so the command cannot tell which rules it breaks:\n${chunk.slice(0, 2000)}`,
     );
 }
 

@@ -1,6 +1,6 @@
 {
   "name": "principle-attack-the-premise",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Apply when two or more fixes that share one premise have failed the same gate. Write the premise down and test it directly before you write another fix that assumes it.",
   "author": {
     "name": "Nick Petalas",

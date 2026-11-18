@@ -1,6 +1,6 @@
 ---
 name: review-code-comments
-version: 0.2.1
+version: 0.3.0
 disable-model-invocation: true
 description: "Review source-code comments for noise, stale explanations, suppressions, and constraints that should be encoded in code, then apply only authorized local cleanups."
 ---
@@ -35,7 +35,7 @@ Treat correctness and safety suppressions as actionable. Look up the rule and de
 
 1. Run the independent comment review. The reviewer may delete comments in an isolated local copy or report proposed deletions, but it must not change application behavior.
 2. Inspect every deletion and flag. Restore anything covered by a proven exception. Reject invented constraints, scope escapes, application-code edits, and deletions that remove a public contract.
-3. Use `how`, `why`, or both when installed and a constraint claim is ambiguous. Without them, trace the symbol, callers, tests, git history, and relevant dependency or protocol source directly. Only read-only evidence may justify the keep.
+3. When a constraint claim is ambiguous, trace the symbol, callers, tests, and relevant dependency or protocol source yourself, run `why` on it when installed (otherwise read its git history directly), or both. Only read-only evidence may justify the keep.
 4. Delete accepted comment noise. For an own-code surprise, prefer a small rename, type, test, or extraction that makes the comment unnecessary when that fix is clearly in scope.
 5. If the required structural fix is non-trivial, stop and hand it to `safe-refactor` when installed. Otherwise write a bounded local refactor proposal with the behavior to preserve, compatibility constraints, and validation seam; do not smuggle the refactor into comment cleanup.
 6. Run the narrow relevant formatter, linter, typecheck, and tests. Inspect the final diff.

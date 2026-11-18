@@ -10,7 +10,7 @@ import {
   type Step,
   type Trace,
   type TraceState,
-  type Vars
+  type Vars,
 } from "../ir.ts";
 
 export function pathGraph(names: string[]) {
@@ -55,6 +55,6 @@ export function pathGraph(names: string[]) {
       return bug;
     },
     lasso: ({ seq, loop }: Trace): Lasso | undefined =>
-      seq.length ? { ...route(seq), loop, stutters: loop === seq.length - 1 } : undefined
+      seq.length ? { ...route(seq), loop, stutters: loop === seq.length - 1 } : undefined,
   };
 }

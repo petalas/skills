@@ -1,6 +1,6 @@
 ---
 name: engineering-mode
-version: 0.7.0
+version: 0.8.0
 description: "Use when starting a software task that needs rigor: a bug, feature, refactor, investigation, performance issue, or any multi-step change to code that will be kept. Picks one playbook, routes to the matching principle skills and power-of-ten, and proves the result on the real artifact. Skip for casual questions, throwaway scripts, or when the user opts out."
 ---
 
@@ -105,7 +105,7 @@ Review routes do not grant remote mutation or human-communication authority.
 
 ## Pick one playbook
 
-Read the matching file before planning. Copy its numbered steps into the active plan verbatim, before any task-specific items. A step you choose not to do stays in the plan with a one-line `skip: <reason>`.
+Read the matching file before planning. Copy its numbered steps into the host's plan or task list first, before any task-specific items.
 
 - Investigation: `playbooks/investigation.md`
 - Bug fix: `playbooks/bug-fix.md`
@@ -132,13 +132,20 @@ The agent that loaded this skill runs the playbook. Delegate steps, never the pl
 
 Use available internal subagent capabilities, not host-specific task names or flags. Choose roles by need. Bulk reading, competing designs, implementation, and independent review are different jobs. Run independent work concurrently when capacity allows. When the host can run subagents in the background, spawn, steer, and resume them there, so a foreground call does not hold your turn while other reports wait. Keep file pointers in prompts and avoid pasting large source blocks. When a child must apply a principle leaf or another user-only sibling skill, put the absolute path of that skill's `SKILL.md` in the child prompt. A child's skill catalog can hide user-only skills.
 
-Give new work to a fresh subagent by default. This covers a fix round, a follow-up, a retry, and the next queue item. The fresh brief consolidates the original brief, every later directive, and the prior agent's report, branch, and worktree. Resume or message an existing agent only when the new work needs state that lives in that agent and is costly to move: its checkout, its uncommitted changes, or a process it still runs, such as a dev server or simulator. A stop or hold order to a running agent is not reuse. Chained resumes can drop directives, so review the artifact instead of trusting a resumed agent's "done" summary.
+A child does not load this skill, so its prompt carries the user's rules. Every child prompt states the goal, the task, the solo-agent sentence above, and these rules:
+
+- The bar in the brief is the whole bar. Add no check, gate, sign-off, or review round above it.
+- With no bar stated, the change must be no worse than its base and pass its own tests.
+- Hold or block only for a failing run at the current state or a bug a user would hit. Report a problem the base already has in one line.
+- Never ask a person a question. Make any reversible choice, then report what you chose and why to the parent. Return to the parent for anything that needs authority this brief did not grant.
+
+Give new work to a fresh subagent by default. This covers a fix round, a follow-up, a retry, and the next queue item. The fresh brief consolidates the original brief, every later directive, and the prior agent's report, branch, and worktree. Resume or message an existing agent only when the new work needs state that lives in that agent and is costly to move: its checkout, its uncommitted changes, or a process it still runs, such as a dev server or simulator.
 
 Read the repository's documented model preferences or `.agents/agent-models.md` when present. Map feature and refactoring delegates to `implementation`, bug fixes to `bug investigation`, performance work and hillclimbs to `performance investigation`, and prose or judgment to `judgment and prose`. Use the same role for that delegate's work throughout the playbook.
 
-Use only host-confirmed model identifiers and the configured global `reasoning profile` when the host supports that model/profile pair. If the role is absent or its value is `auto` or `inherit-parent`, omit both overrides. For a missing, `auto`, or `inherit-parent` reasoning profile, omit only the reasoning override. If a configured pair is rejected, report the fallback and retry once without either override. If that also fails, perform the work locally or record the delegation gap. Do not construct model identifiers from profile names. A second opinion should differ by model family or reasoning profile when possible.
+Use only host-confirmed model identifiers and the configured global `reasoning profile` when the host supports that model/profile pair. If the role is absent or its value is `auto` or `inherit-parent`, omit both overrides. For a missing, `auto`, or `inherit-parent` reasoning profile, omit only the reasoning override. If a configured pair is rejected, report the fallback and retry once without either override. If that also fails, perform the work locally or record the delegation gap. Do not construct model identifiers from profile names. A second opinion is the same prompt on another vendor's model when the host offers one. Otherwise use another model family or reasoning profile.
 
-Match reasoning to the job. Start each subagent from its role's configured reasoning profile. When the host confirms an ordered set of reasoning profiles for that model, step up one for the hardest work, down one for judgment work, and down two or more for routine reading or mechanical edits. Use a faster speed option only when the user is blocked right now. Keep verification on its configured profile and model. Never change the model family. If the host rejects the adjusted choice, retry once with the configured pair and say so. When the role has no configured reasoning profile, keep the reasoning override omitted.
+Match reasoning to the job. Start each subagent from its role's configured reasoning profile. When the host confirms an ordered set of reasoning profiles for that model, step up one for the hardest work, down one for judgment work, and down two or more for routine reading or mechanical edits. Keep verification on its configured profile and model. Never change the model family. If the host rejects the adjusted choice, retry once with the configured pair and say so. When the role has no configured reasoning profile, keep the reasoning override omitted.
 
 ## Handoff
 

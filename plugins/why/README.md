@@ -1,6 +1,6 @@
 # why
 
-Investigate why code has its current shape using read-only repository history, issue tracking, user-scoped documents, observability, error tracking, and product data.
+Explain why code has its current shape from the read-only record: commits, change discussions, and other in-scope sources, cited, with inferences marked.
 
 ## Install
 

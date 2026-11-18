@@ -9,7 +9,7 @@ const PUNCT = new Map([
   [124, "|->"],
   [58, ":>"],
   [64, "@@"],
-  [46, ".."]
+  [46, ".."],
 ]);
 const SPACE = /\s/;
 export const isSpace = (c: number) =>
@@ -53,7 +53,7 @@ const UNESCAPED: { [c: string]: string } = {
   n: "\n",
   t: "\t",
   r: "\r",
-  f: "\f"
+  f: "\f",
 };
 
 const models = new Map<string, Value>();
@@ -66,7 +66,7 @@ const model = (name: string) => {
 export function parseValue(text: string): Value {
   const tokens: string[] = [];
   const starts: number[] = [];
-  for (let pos = 0; ; ) {
+  for (let pos = 0; ;) {
     while (pos < text.length && isSpace(text.charCodeAt(pos))) pos++;
     if (pos === text.length) break;
     const end = tokenEnd(text, pos);
@@ -98,7 +98,7 @@ export function parseValue(text: string): Value {
   };
   const string = (t: string) => {
     let s = "";
-    for (let j = 1, from = 1; ; ) {
+    for (let j = 1, from = 1; ;) {
       const k = t.indexOf("\\", j);
       if (k === -1 || k >= t.length - 1) return s + t.slice(from, -1);
       const c = UNESCAPED[t[k + 1]];

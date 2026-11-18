@@ -20,7 +20,7 @@ Use engineering-mode. Investigate why background jobs time out every few hours. 
 Use how to trace notification deduplication from the request entry point to the stored record. Check whether subscriber lookup repeats per recipient.
 ```
 
-For a narrow symbol, one agent can follow callers, types, state changes, and outputs. For a subsystem, `how` can assign independent read-only lanes to internal subagents and then resolve their findings against the code. `how` explains and does not critique. Use [`adversarial-review`](../../plugins/adversarial-review/README.md) when you want a structural judgment of a design.
+`how` starts one read-only subagent that explores the code and writes the explanation, or follows the same brief itself when the host cannot spawn one. `how` explains and does not critique. Use [`adversarial-review`](../../plugins/adversarial-review/README.md) when you want a structural judgment of a design.
 
 ## Investigate intent with `why`
 
@@ -28,7 +28,7 @@ For a narrow symbol, one agent can follow callers, types, state changes, and out
 Use why to find when the retry limit became five, what evidence supported it, and whether that evidence still applies.
 ```
 
-`why` starts with source history and local documentation. It may inspect other read-only evidence that you placed in scope, such as issue history, observability, error tracking, or analytics. It cites direct evidence, labels inference, and reports missing records.
+`why` answers from the record, not the code. It reads the commits and change discussions that introduced the code and each later change, and looks at other read-only sources you placed in scope when that trail is thin. It cites what the authors wrote, marks its own inferences, and says what the record does not answer.
 
 It never posts to a tracker or contacts an author. It does not search workplace chat, private correspondence, or another person's private space, even when such access exists.
 

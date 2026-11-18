@@ -4,7 +4,7 @@ const PREFIX: { [level: number]: string } = {
   [LEVEL.ERROR]: "Error: ",
   [LEVEL.TLCBUG]: "TLC Bug: ",
   [LEVEL.WARNING]: "Warning: ",
-  [LEVEL.STATE]: "State "
+  [LEVEL.STATE]: "State ",
 };
 const MINUTE = 60_000;
 const HOUR = 3_600_000;
@@ -28,7 +28,7 @@ const firstLine = ({ code, level }: Message, line: string) => {
   if (code === EC.TLC_FINISHED)
     return line.replace(
       /^Finished in (\d+)ms/,
-      (_, ms: string) => `Finished in ${runtime(Number(ms))}`
+      (_, ms: string) => `Finished in ${runtime(Number(ms))}`,
     );
   return (PREFIX[level] ?? "") + line;
 };

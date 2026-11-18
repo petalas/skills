@@ -104,7 +104,7 @@ export const EC = {
   TLC_STATE_PRINT2: 2217,
   TLC_STATE_PRINT3: 2218,
   TLC_SANY_END: 2219,
-  TLC_SANY_START: 2220
+  TLC_SANY_START: 2220,
 } as const;
 
 export const LEVEL = { NONE: 0, ERROR: 1, TLCBUG: 2, WARNING: 3, STATE: 4 } as const;
@@ -258,7 +258,7 @@ const ESCAPES: { [c: string]: string } = {
   "\n": "\\n",
   "\t": "\\t",
   "\r": "\\r",
-  "\f": "\\f"
+  "\f": "\\f",
 };
 const quote = (s: string) => `"${s.replace(/["\\\n\t\r\f]/g, (c) => ESCAPES[c])}"`;
 
@@ -402,7 +402,7 @@ const setKey = (members: Value[]) => {
     }
   if (!ascending(others)) others = others.sort(byText);
   let s = "{";
-  for (let i = 0; i < ints.length; ) {
+  for (let i = 0; i < ints.length;) {
     let j = i;
     while (j + 1 < ints.length && ints[j + 1] - ints[j] <= 1) j++;
     s += `${s.length > 1 ? "," : ""}${span(ints[i], ints[j])}`;
@@ -489,7 +489,7 @@ export const findTrace = <Id>(
   counterexample: TraceState[],
   names: string[],
   rule: Rule,
-  find: Find<Id>
+  find: Find<Id>,
 ) => {
   const trace: (TraceState & { values: Value[]; id: Id | undefined })[] = [];
   for (const { action, vars } of counterexample) {
@@ -501,7 +501,7 @@ export const findTrace = <Id>(
   for (let i = 0; i < end; i++)
     if (trace[i].id === undefined)
       throw new Error(
-        `TLC's trace for ${rule.name} has a state before its last that the dump does not list.`
+        `TLC's trace for ${rule.name} has a state before its last that the dump does not list.`,
       );
   return trace;
 };
@@ -517,7 +517,7 @@ export const pastState = (
   vars: Vars,
   start: boolean,
   marked: Iterable<Rule>,
-  excluded: boolean
+  excluded: boolean,
 ): PastState => {
   const breaks: Rule[] = [];
   for (const r of marked) if (!hasRule(breaks, r)) breaks.push(r);
@@ -531,7 +531,7 @@ const deadlockRule = ({ invariants, properties }: Spec): Rule => ({
   name:
     invariants.includes("NoDeadlock") || properties.includes("NoDeadlock")
       ? CHECK_DEADLOCK
-      : "NoDeadlock"
+      : "NoDeadlock",
 });
 
 export const hasSection = ({ written }: Spec, ...keys: string[]) => {

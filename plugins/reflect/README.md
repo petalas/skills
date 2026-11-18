@@ -1,6 +1,6 @@
 # reflect
 
-Review the active session through independent lenses and propose durable skill improvements for user approval.
+Mine the active session for durable learnings and propose concrete skill edits for user approval.
 
 ## Install
 

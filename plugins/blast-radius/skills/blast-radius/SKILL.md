@@ -1,6 +1,6 @@
 ---
 name: blast-radius
-version: 0.2.1
+version: 0.3.0
 disable-model-invocation: true
 description: "Find what a change could break outside its diff, identify the safety facts it depends on, and prove those facts with executable evidence when practical."
 ---
@@ -27,7 +27,7 @@ For each safety fact, get as far down this ladder as practical and report where 
 
 ## Steps
 
-1. **Read the change.** Inspect the requested diff, changed symbols, surrounding code, and local repository history. Use `why` when installed and historical intent is material. Without it, inspect read-only git history, tests, comments, and available runtime evidence directly, separating sourced intent from inference.
+1. **Read the change.** Inspect the requested diff, changed symbols, surrounding code, and local repository history. Pull the change's commits and linked change discussion read-only, and separate sourced intent from inference.
 2. **State the behavioral delta.** Explain what now behaves differently, including effects not obvious from the diff.
 3. **Find the load-bearing safety facts.** Most changes depend on one or two propositions. Name them precisely before producing a long risk list.
 4. **Look beyond symbol search.** Check pinned dependency behavior, local patches, lifecycle timing, concurrency, wire formats, persisted data, generated artifacts, feature flags, other languages or services reading the same data, and callers several hops downstream.

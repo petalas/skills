@@ -9,12 +9,14 @@ The two most common design mistakes are taking the agent's first design and poli
 ## Settle the caller experience with `architect`
 
 ```text
-Use architect to design the import pipeline before implementation. Start with caller examples, then define types, ownership, failure behavior, and the module map. Stop before coding.
+Use architect to design the import pipeline before implementation. Stop before coding.
 ```
 
-The checkpoint matters when the design contains a product, scope, safety, or one-way decision that only you can make. Internal agents may compare evidence and options. They do not decide for you by vote.
+`architect` traces every system the change touches first. Then it sketches two different shapes, each with types, signatures, and module boundaries, and picks the one where each piece of state has one owner, each task has one way to do it, and callers need to know least. For a large or contested design, it runs `arena` instead of sketching alone.
 
-The design is not sacred once code starts. If implementation shows the same workaround in unrelated places, or types that only compile with forced casts, `architect` treats that as proof the design is wrong. It returns to the sketch instead of patching around it.
+"Stop before coding" matters when the design contains a product, scope, safety, or one-way decision that only you can make. Internal agents may compare evidence and options. They do not decide for you by vote.
+
+The design is not sacred once code starts. If the same workaround keeps coming back, `architect` redesigns instead of patching around it.
 
 ## Compare candidates with `arena`
 

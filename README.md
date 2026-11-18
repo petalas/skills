@@ -18,7 +18,7 @@ If you only want to install a skill, use the commands below and ignore the inter
 | Skill                                                                                                                        | What it does                                                                                                                                           |
 | ---------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | [`adversarial-review`](plugins/adversarial-review/README.md)                                                                 | Run independent read-only reviewers and apply lead judgment to their findings.                                                                         |
-| [`architect`](plugins/architect/README.md)                                                                                   | Design non-trivial code from usage and module boundaries before implementation.                                                                        |
+| [`architect`](plugins/architect/README.md)                                                                                   | Design non-trivial code from types and module boundaries before implementation.                                                                        |
 | [`arena`](plugins/arena/README.md)                                                                                           | Generate, judge, and synthesize independent candidates for one artifact.                                                                               |
 | [`auditable-run`](plugins/auditable-run/README.md)                                                                           | Design and execute an evidence-driven local workflow for a large task when no focused playbook fits.                                                   |
 | [`automate-me`](plugins/automate-me/README.md)                                                                               | Create or update a personal mode skill from the user's stated preferences and workspace-scoped conversation history.                                   |
@@ -67,7 +67,7 @@ If you only want to install a skill, use the commands below and ignore the inter
 | [`principle-test-behavior-not-implementation`](plugins/principle-test-behavior-not-implementation/README.md)                 | Apply when you write, change, or keep a test. Assert what the code's users can observe, so that the test fails when that behavior breaks and keeps ... |
 | [`principle-type-system-discipline`](plugins/principle-type-system-discipline/README.md)                                     | Apply when designing types, reviewing a function signature, or writing code in any statically-typed language. Make illegal states unrepresentable, ... |
 | [`recall`](plugins/recall/README.md)                                                                                         | Reconstruct recent solo-development context and return a concise current-state brief.                                                                  |
-| [`reflect`](plugins/reflect/README.md)                                                                                       | Review the active session through independent lenses and propose durable skill improvements for user approval.                                         |
+| [`reflect`](plugins/reflect/README.md)                                                                                       | Mine the active session for durable learnings and propose concrete skill edits for user approval.                                                      |
 | [`regression-test`](plugins/regression-test/README.md)                                                                       | Use when the user asks for a regression test, or when a bug has an obvious cheap local test seam. Do not use for general TDD or test-first feature ... |
 | [`review-code-comments`](plugins/review-code-comments/README.md)                                                             | Review source-code comments and apply only authorized local cleanups.                                                                                  |
 | [`safe-refactor`](plugins/safe-refactor/README.md)                                                                           | High-value safe refactors with evidence first                                                                                                          |
@@ -78,7 +78,7 @@ If you only want to install a skill, use the commands below and ignore the inter
 | [`technical-writing`](plugins/technical-writing/README.md)                                                                   | Layered technical-writing standard: Diataxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use for $te... |
 | [`typescript-best-practices`](plugins/typescript-best-practices/README.md)                                                   | TypeScript best practices. Use when reading or editing any TypeScript or JavaScript file (.ts, .tsx, .js, .mjs, .cjs).                                 |
 | [`unslop`](plugins/unslop/README.md)                                                                                         | Cut AI tells from any writing. Use when writing or editing prose a person will read.                                                                   |
-| [`why`](plugins/why/README.md)                                                                                               | Investigate why code has its current shape from read-only evidence.                                                                                    |
+| [`why`](plugins/why/README.md)                                                                                               | Explain why code has its current shape from its read-only record.                                                                                      |
 | [`worktree-cleanup`](plugins/worktree-cleanup/README.md)                                                                     | Audit git worktrees and local development caches, then remove only targets proven unused and recoverable.                                              |
 
 See the [full catalog](docs/PLUGIN_CATALOG.md) for categories and installation.
@@ -212,9 +212,9 @@ the user handles communication with other people.
 
 ## Pstack provenance
 
-The derived collection uses pstack 0.15.36 at commit
-`4dd1d05818d19792e7cd6e818f1667f95f7e1dbe` as its fixed upstream baseline.
-See [the 0.15.36 port decisions](docs/research/pstack-0.15.36-update.md) for changes and exclusions.
+The derived collection uses pstack 0.15.43 at commit
+`2f87c854fe3e2fcda44ca86b46ede35aad3c46b7` as its fixed upstream baseline.
+See [the 0.15.43 port decisions](docs/research/pstack-0.15.43-update.md) for changes and exclusions.
 Each substantially copied or adapted skill contains Lauren Tan's full MIT
 notice and an exact source-path table inside its installed directory. See
 [the import manifest](docs/pstack-imports.json) and the

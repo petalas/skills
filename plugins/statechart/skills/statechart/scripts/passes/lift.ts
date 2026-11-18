@@ -6,7 +6,7 @@ import {
   must,
   type Region,
   tupleKey,
-  unkey
+  unkey,
 } from "../ir.ts";
 
 export function liftToParents(states: ChartState[], steps: ChartStep[]) {

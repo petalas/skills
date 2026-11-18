@@ -1,6 +1,6 @@
 {
   "name": "principle-fix-root-causes",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Apply when debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the state it handles is legitimate.",
   "author": {
     "name": "Nick Petalas",

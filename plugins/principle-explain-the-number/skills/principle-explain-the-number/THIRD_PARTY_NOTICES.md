@@ -5,8 +5,8 @@
 This skill includes material copied or adapted from pstack.
 
 - Repository: https://github.com/cursor/plugins
-- Source commit: 4dd1d05818d19792e7cd6e818f1667f95f7e1dbe
-- Source subtree: https://github.com/cursor/plugins/tree/4dd1d05818d19792e7cd6e818f1667f95f7e1dbe/pstack
+- Source commit: 2f87c854fe3e2fcda44ca86b46ede35aad3c46b7
+- Source subtree: https://github.com/cursor/plugins/tree/2f87c854fe3e2fcda44ca86b46ede35aad3c46b7/pstack
 - Source-to-installed-file mappings:
 
 - `skills/principle-explain-the-number/SKILL.md` -> `SKILL.md` (modified)

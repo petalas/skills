@@ -1,7 +1,7 @@
 {
   "name": "architect",
-  "version": "0.3.0",
-  "description": "Design non-trivial code from caller usage, types, signatures, and module boundaries before implementation, then implement against the chosen sketch when requested.",
+  "version": "0.4.0",
+  "description": "Design non-trivial code from types, signatures, and module boundaries before implementation, then implement against the chosen sketch when requested.",
   "author": {
     "name": "Nick Petalas",
     "email": "webmasternikos@gmail.com",
@@ -15,8 +15,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "architect",
-    "shortDescription": "Design non-trivial code from usage and module boundaries before implementation.",
-    "longDescription": "Design non-trivial code from caller usage, types, signatures, and module boundaries before implementation, then implement against the chosen sketch when requested.",
+    "shortDescription": "Design non-trivial code from types and module boundaries before implementation.",
+    "longDescription": "Design non-trivial code from types, signatures, and module boundaries before implementation, then implement against the chosen sketch when requested.",
     "developerName": "Nick Petalas",
     "category": "Coding",
     "capabilities": ["Interactive", "Write"],

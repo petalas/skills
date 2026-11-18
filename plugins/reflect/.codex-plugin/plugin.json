@@ -1,7 +1,7 @@
 {
   "name": "reflect",
-  "version": "0.5.0",
-  "description": "Review the active session through independent lenses and propose durable skill improvements for user approval.",
+  "version": "0.6.0",
+  "description": "Mine the active session for durable learnings and propose concrete skill edits for user approval.",
   "author": {
     "name": "Nick Petalas",
     "email": "webmasternikos@gmail.com",
@@ -15,8 +15,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "reflect",
-    "shortDescription": "Review the active session through independent lenses and propose durable skill improvements for user approval.",
-    "longDescription": "Review the active session through independent lenses and propose durable skill improvements for user approval.",
+    "shortDescription": "Mine the active session for durable learnings and propose concrete skill edits for user approval.",
+    "longDescription": "Mine the active session for durable learnings and propose concrete skill edits for user approval.",
     "developerName": "Nick Petalas",
     "category": "Coding",
     "capabilities": ["Interactive", "Write"],

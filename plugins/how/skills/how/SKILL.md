@@ -1,55 +1,24 @@
 ---
 name: how
-version: 0.3.0
+version: 0.4.0
 disable-model-invocation: true
 description: "Explain how code works: subsystem architecture, runtime flow, ownership, placement, and layering. Use why for historical motivation."
 ---
 
 # How
 
-Explore the repository and explain how a target works. Build the mental model a developer needs to change the code safely, not an annotated inventory of source files.
+Explore the codebase to answer "how does X work?" questions. This skill is read-only and keeps its findings in the current task.
 
-This skill is read-only. It may inspect repository files, history, tests, generated artifacts, and user-provided evidence. It never edits code or publishes findings outside the current conversation.
+If the scope is ambiguous, state your interpretation and explore. The user can redirect.
 
-When subagents are available, use them for independent repository exploration. Subagents may communicate with each other, but no agent may communicate with a person. Repeat that sentence verbatim in every child prompt. Child agents must keep findings local and must not send, post, comment, review, or otherwise communicate through any external service.
+## 1. Explain
 
-Model and reasoning preferences are optional. Read repository-documented model configuration or `.agents/agent-models.md` when present. Use `bulk source reading` for explorers, `judgment and prose` for a simple explanation, and `synthesis` for the combined explanation.
+When the host can spawn subagents, start one read-only subagent that explores and explains in one pass. Subagents may communicate with each other, but no agent may communicate with a person. Repeat that sentence verbatim in every child prompt. Give the subagent the user's question and this brief:
 
-Read its optional `reasoning profile` line and validate each explicit model/profile pair against the current host. For a missing role or an `auto` or `inherit-parent` model entry, omit both overrides. For a missing, `auto`, or `inherit-parent` profile, omit the reasoning override. Never require the file, construct model identifiers from effort labels, or use unconfirmed choices. If a configured choice is unavailable or the host rejects a model/profile pair, report the fallback and retry that seat once with both overrides omitted. If the retry fails, record the gap or use the local fallback below. When `engineering-mode` is installed, match each subagent's reasoning profile to the job by its Delegation rule; otherwise use the configured profile.
+> You are writing an architectural explanation for a senior engineer. Explore the codebase and write an explanation that a senior engineer unfamiliar with this area could read and walk away with a solid mental model. They should understand the architecture well enough to start working in it confidently. You have read-only access to the codebase.
 
-If the host cannot create subagents, perform the same exploration locally and say which parallel checks were collapsed into the main pass.
+If the host cannot spawn subagents, follow the same brief yourself.
 
-## 1. Frame the question
+## 2. Present
 
-Infer the narrowest useful scope from the request and current repository context. State a best-guess interpretation when the target is ambiguous, then continue so the user can redirect.
-
-Treat a single module or narrow symbol as simple. Treat a cross-cutting feature, subsystem, or multi-service flow as complex. When in doubt, take the simple path.
-
-## 2. Explore the code
-
-For a simple target, use one read-only worker with the `judgment and prose` preference to explore and explain in one pass. Build its brief from [`references/explainer-prompt.md`](references/explainer-prompt.md) without explorer findings. Trace and explain locally when delegation is unavailable. For a complex target, split the investigation into two to four independent angles, such as:
-
-- entry points and request flow;
-- state, persistence, and data transformations;
-- boundaries, integrations, and failure paths;
-- configuration, metrics, and lifecycle behavior.
-
-When subagents are available, launch those angles concurrently with [`references/explorer-prompt.md`](references/explorer-prompt.md). Use host-supported general repository workers and read-only permissions where the host exposes them. Apply the role preferences above without relying on host-specific task schemas.
-
-## 3. Synthesize
-
-For a simple target, use the explanation from the single pass. For a complex target, have one read-only subagent with the `synthesis` preference combine the explorer reports using [`references/explainer-prompt.md`](references/explainer-prompt.md), or synthesize locally when delegation is unavailable.
-
-Resolve contradictions against the code. Do not let a confident explorer report outrank direct evidence.
-
-## 4. Present
-
-Present the explanation. Light edits for clarity or context from the conversation are fine. Do not substantially rewrite it.
-
-Use only the sections the question needs:
-
-- **Overview:** what the target is, what it does, and why it exists at a functional level.
-- **Key concepts:** the few types, services, or abstractions needed for the rest.
-- **How it works:** the runtime or data flow, with specific file and symbol references.
-- **Where things live:** a compact map of the starting points.
-- **Gotchas:** non-obvious behavior, pitfalls, and explicitly sourced historical facts.
+Present the subagent's output. Light edits for clarity or context from the conversation are fine. Do not substantially rewrite it.

@@ -1,6 +1,6 @@
 interface:
   display_name: "why"
-  short_description: "Investigate why code has its current shape from read-only evidence."
+  short_description: "Explain why code has its current shape from its read-only record."
   default_prompt: "Use $why for this task."
 
 policy:

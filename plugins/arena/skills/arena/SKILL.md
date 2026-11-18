@@ -1,6 +1,6 @@
 ---
 name: arena
-version: 0.4.0
+version: 0.5.0
 disable-model-invocation: true
 description: "Generate several independent candidates for the same non-trivial artifact, judge them against a concrete rubric, and synthesize one verified result."
 ---
@@ -37,7 +37,7 @@ Each candidate returns the artifact and a short rationale naming alternatives co
 
 ## 3. Cross-judge
 
-After every candidate has finished writing, spawn one independent read-only judge to score all candidates against the rubric and recommend a base with rationale. The judge never comes from the parent's model family. Try only the `independent judge` entries the host confirms belong to another family, in pool order. An `auto` or `inherit-parent` entry is the parent model, so it never judges. If the host rejects an entry, try the next one. If no configured entry from another family runs, try any other-family model the host confirms is available. If none runs, skip the judge, pick the base alone in the next phase, and say so. If you cannot tell the parent's model family, try the pool's explicit entries in order and say that the family check did not run. Let the judge work while the parent reads candidates in the next phase. Do not let the judge edit candidates.
+After every candidate has finished writing, spawn one independent read-only judge to score all candidates against the rubric and recommend a base with rationale. The judge never comes from the parent model's vendor, even from another model family of that vendor. Use the first `independent judge` entry the host confirms comes from another vendor. An `auto` or `inherit-parent` entry is the parent model, so it never judges. If the host rejects an entry, try the next such entry. If none runs, or the pool has none from another vendor, skip the judge, pick the base alone in the next phase, and say so. If you cannot tell the parent's vendor, use the pool's first explicit entry and say that the vendor check did not run. Let the judge work while the parent reads candidates in the next phase. Do not let the judge edit candidates.
 
 ## 4. Pick
 

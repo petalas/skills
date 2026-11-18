@@ -6,7 +6,7 @@ import {
   type Region,
   tupleKey,
   unkey,
-  type Walk
+  type Walk,
 } from "../ir.ts";
 
 type Move = { from: string[]; text: string; to: string[] };
@@ -16,7 +16,7 @@ export function regionsLie(
   regions: Region[],
   { names, keys, sorted, drawnLabels, together }: Labels,
   { from, to, starts }: Walk,
-  order: Int32Array
+  order: Int32Array,
 ) {
   if (names.length < 2) return undefined;
   const combo = (i: number) => {

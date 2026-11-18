@@ -1,7 +1,7 @@
 {
   "sourceRepository": "https://github.com/cursor/plugins",
-  "sourceCommit": "4dd1d05818d19792e7cd6e818f1667f95f7e1dbe",
-  "sourcePluginVersion": "0.15.36",
+  "sourceCommit": "2f87c854fe3e2fcda44ca86b46ede35aad3c46b7",
+  "sourcePluginVersion": "0.15.43",
   "license": "MIT",
   "copyright": "Copyright (c) 2026 Lauren Tan",
   "licenseSourceSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
@@ -14,8 +14,8 @@
         {
           "source": "skills/principle-attack-the-premise/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "6a932884daad4aa189e9b5d1665226bbc75621d4d2a398fd4003bebd382f4599",
-          "sourceNormalizedSha256": "2779f8e6ba1aa9d68890f6e238681b78c7465aed4c055e871ece90b2d2971fcf"
+          "sourceSha256": "831e916c540f4b6b720b7472aeea6e6ef93996655e36cc2517221f6f2081b480",
+          "sourceNormalizedSha256": "e8166486eb454d5e3e2319ae2ba836ce5f580f5ba10cd5f1d41b65f34be49648"
         }
       ],
       "inventorySource": "skills/principle-attack-the-premise/SKILL.md"
@@ -27,8 +27,8 @@
         {
           "source": "skills/principle-boundary-discipline/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "62ac2862c2caa22dd14531f51c9c6bb445ceb198ca98a687e25b4d47c1f10a28",
-          "sourceNormalizedSha256": "6c3a7741e17da6378cafad78c4febd877f5b7fabb585ed49109776c2007ce38a"
+          "sourceSha256": "c02c26cca3906bfd57829535f8fa7ee9e00df037b4dbb24e5f85ec9e12710b48",
+          "sourceNormalizedSha256": "78c1d950f890dcb09fdb40c9494a3a812c2297073621fba994abfa0ac1476c77"
         }
       ],
       "inventorySource": "skills/principle-boundary-discipline/SKILL.md"
@@ -41,8 +41,8 @@
         {
           "source": "skills/principle-build-the-lever/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "3434b0ad0c640c6f1d7960be7a8986c3bcdc14e26060360dec29903df60074ff",
-          "sourceNormalizedSha256": "7a3b8e1aec7a8b2e041a21961d7abbff15e785beaed923f413e0e086905e2b27"
+          "sourceSha256": "753d81cf9ca2a4e9d1f057429f0c63c9c622e6022dd877ec97ec15f442076aac",
+          "sourceNormalizedSha256": "ced0bbc9025436e35fb659e9e1ccb7369b9d41c932e0e27f73c2fb5fc6beb9b3"
         }
       ],
       "inventorySource": "skills/principle-build-the-lever/SKILL.md"
@@ -93,8 +93,8 @@
         {
           "source": "skills/principle-fix-root-causes/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "8df3c8c3fe57eb0055a5c8efab8ab144557fdf301da70b1cdc77a3a3ef3f3052",
-          "sourceNormalizedSha256": "bb5a3f3aee09306887b9ee8954e472028682ae5f6f474428b7e3724400e5ca77"
+          "sourceSha256": "79afd7e67d8951203231f6f1ccfc7b4a1f30d8d6cdb68e92755c80012414dbeb",
+          "sourceNormalizedSha256": "23fafeebf2f4da5296143513f47eadf9aa2a98258aeed593904f1b3713730bf7"
         }
       ],
       "inventorySource": "skills/principle-fix-root-causes/SKILL.md"
@@ -106,8 +106,8 @@
         {
           "source": "skills/principle-foundational-thinking/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "864b827e8199d946ce58beca0f89c4ed4099ed6e426fb698a3aaa45de2a9eea2",
-          "sourceNormalizedSha256": "01e9587f0966c4118c669ca5627be4ce48b2a8350bb877f99ac90c802e360345"
+          "sourceSha256": "5c63eecf4b83ea5a99eda7a95a96cac0929d2dce7393d7089c83917bc12cf820",
+          "sourceNormalizedSha256": "4d08c3f8b6502f743edd0c405521da9ec81a407b3ce282bd12a9a162d7a1ddce"
         }
       ],
       "inventorySource": "skills/principle-foundational-thinking/SKILL.md"
@@ -146,8 +146,8 @@
         {
           "source": "skills/principle-make-operations-idempotent/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "7aa9327cf1f1aa057e95d47a0a78bd88a8f9d556b608866fee939d455a53a019",
-          "sourceNormalizedSha256": "e46480d3e691324fd5a5517593797b7d7d8419111dbdef16294cbc0c5caad971"
+          "sourceSha256": "76ad0a99b6ff2a05a159accfeee48412d62f62774eb8d05bbff26a1f3aa3eab5",
+          "sourceNormalizedSha256": "02f0af256336e8e347ac8a5c07eec1819c53196efb00fae2eaa1e657be4a2e72"
         }
       ],
       "inventorySource": "skills/principle-make-operations-idempotent/SKILL.md"
@@ -167,13 +167,13 @@
     },
     {
       "name": "principle-minimize-reader-load",
-      "disposition": "adapt",
+      "disposition": "copy",
       "mappings": [
         {
           "source": "skills/principle-minimize-reader-load/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "1ea2b7fef2391cae5844c4efdbd59031f775e8a52d06b7495d707229a200dcca",
-          "sourceNormalizedSha256": "53b762df89e7c9c854f5688d5f40ddab4a667d3a48a3a666234ece101915a4da"
+          "sourceSha256": "22d27deffb0a3726858d0d4b02d71acd4a3eb4d44e218bc89b66e49dc9823937",
+          "sourceNormalizedSha256": "e76fce35113fc85e4e6a6fdccde7bbc6bee77ba56ef7ca366700a84717b99272"
         }
       ],
       "inventorySource": "skills/principle-minimize-reader-load/SKILL.md"
@@ -185,8 +185,8 @@
         {
           "source": "skills/principle-model-the-domain/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "52c0d85e0c3827c41c18299b642657d7b47eaf77b7b31609e42e0df42b84c75f",
-          "sourceNormalizedSha256": "fe7febd72c1c6611de67450182f33aab4ce1674cdc655ade9795582a1a990da1"
+          "sourceSha256": "97c6214dc6a18b93177dda6429185a8640878b36ddee6ec9400c23a0eb9be2d8",
+          "sourceNormalizedSha256": "15d676322d5a38caeeaffdc096d386995cd2eaf18a4763603ae67426cf1b39f2"
         }
       ],
       "inventorySource": "skills/principle-model-the-domain/SKILL.md"
@@ -220,13 +220,12 @@
     {
       "name": "principle-prove-it-works",
       "disposition": "adapt",
-      "coordinatesSubagents": true,
       "mappings": [
         {
           "source": "skills/principle-prove-it-works/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "ec79a15025bac8d33d62011c54f3b612733fd2a024e623b531b3637aa75070e2",
-          "sourceNormalizedSha256": "aac71fbb0ac5d421091b3244b406c1eed18e922731d1eac5129725c770ca512a"
+          "sourceSha256": "3d6c482e341974cfcb8d19ebf66fb1d4274d8673af35e36d3c231a6aa9e03f25",
+          "sourceNormalizedSha256": "35fd22f1b977575c03b0cf23b4ee31bc4ca831537ec6bb6df334cbc38b35d918"
         }
       ],
       "inventorySource": "skills/principle-prove-it-works/SKILL.md"
@@ -251,8 +250,8 @@
         {
           "source": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "05294b40448e927c5da1c7b6f5c6b9fed3744637e3833d2d948b9154a9dd00bb",
-          "sourceNormalizedSha256": "1230ccb427f36aaf6f366ff551f26de1f51f88e747a31cb2e9f69996108fe034"
+          "sourceSha256": "2e5625d686b657e0b607c329fd8043bf50261b808239308fe4c6776e2817e95a",
+          "sourceNormalizedSha256": "58afc8ebeaa74dc41087d212a11dfb77ef7f7116e1cd94e2af361b583d2486b5"
         }
       ],
       "inventorySource": "skills/principle-separate-before-serializing-shared-state/SKILL.md"
@@ -264,8 +263,8 @@
         {
           "source": "skills/principle-sequence-verifiable-units/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "2ccbbacc56ace5afdfb8670cef19d7bd009fb2a0033b9a741cbdf2b6baf72187",
-          "sourceNormalizedSha256": "ee43be1736c54acc1cfac1c6b7dfc471a839fe981ebf5ddddaadd9a197be5514"
+          "sourceSha256": "ab0cc331cf317c07bb0ed6dd13ee9f618338b36e4e851521977bc5c4a8d429e1",
+          "sourceNormalizedSha256": "84cb40de52fab775e49a0120805a36f5e62ebebd4acdfa6f5a4d59077ba6930c"
         }
       ],
       "inventorySource": "skills/principle-sequence-verifiable-units/SKILL.md"
@@ -290,8 +289,8 @@
         {
           "source": "skills/principle-test-behavior-not-implementation/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "f7223698623b6a26fea49c751e466b38e6691b1f32ce841d3983e7ffbe2b74a6",
-          "sourceNormalizedSha256": "c9797bd50b200e5d7fd85f7b49a800c71fd56d33f39ce6aca4978c9f094b0acb"
+          "sourceSha256": "42afc1a2c7176363b6410cfde06a9fd3e96f5022ba86bdb8de4838ad65c2442d",
+          "sourceNormalizedSha256": "82cf99ac45405868fbab8fb884bf3c8ce476605c2dd4be08683abcaad4b4de31"
         }
       ],
       "inventorySource": "skills/principle-test-behavior-not-implementation/SKILL.md"
@@ -303,8 +302,8 @@
         {
           "source": "skills/principle-type-system-discipline/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "5cdaf79785e3c12b2592b9469ee8c272143eb86ab7a18d8382197cea5fd30106",
-          "sourceNormalizedSha256": "3c448f7cf7c42c5c570bf5f9c1830297fcc19f38e3c00f6ceafcf400807f1804"
+          "sourceSha256": "9cd1ce345bc9d666c73c64c89c89164217b659aa4c4dde5600cbbe6f6e775461",
+          "sourceNormalizedSha256": "e4a6473b8f2c32d035a23f0d70518229febd9a213350fed83232b8ff8e081823"
         }
       ],
       "inventorySource": "skills/principle-type-system-discipline/SKILL.md"
@@ -317,8 +316,8 @@
         {
           "source": "skills/unslop/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "ccab208e315ce05e2fab8eeee2f7879f1289b5c6844840b2d307adf31c79144f",
-          "sourceNormalizedSha256": "9949415723757efd28636bf891e11a55558f5e335ac8815f6a939388d01463be"
+          "sourceSha256": "2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0",
+          "sourceNormalizedSha256": "ca4ed7defa0a944468a6162b6812ce461f5023095f5bde68b7b99429a9bc2447"
         }
       ],
       "inventorySource": "skills/unslop/SKILL.md"
@@ -343,8 +342,8 @@
         {
           "source": "skills/technical-writing/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "61fe9c424a798ebf36ad94941f87be049cb8827bdf86d21474a0dde37b513c43",
-          "sourceNormalizedSha256": "07ad88ed6fe539b9c89705e1e3137dc1cd0dcfc33f671a215710369d7a09d701"
+          "sourceSha256": "0a620885599cdde5a0a31fa39878144c10f61c894b56bf4a9ff779496e718b14",
+          "sourceNormalizedSha256": "beccd95100dafbaf761fc60e88660d27b523027a54e639be82aa8000557ba563"
         }
       ],
       "inventorySource": "skills/technical-writing/SKILL.md"
@@ -390,20 +389,8 @@
         {
           "source": "skills/how/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "08a00079bb15b4258874ac3ff62d4ca7e94350ffedb521d0fd296dc9dd21904e",
-          "sourceNormalizedSha256": "f9ba63b3e81bb9673191e0576ef436ce562ebbddfd56c9ba6f7109f1cb32e1d7"
-        },
-        {
-          "source": "skills/how/references/explainer-prompt.md",
-          "destination": "references/explainer-prompt.md",
-          "sourceSha256": "ddb89cebefc24e2b54517a331aedfe045b6971e101f45c71b8cef4cccff45bff",
-          "sourceNormalizedSha256": "6c516599a234aca6caaae5eae18c445b4529c4bf1ff222bef075f510d6c93072"
-        },
-        {
-          "source": "skills/how/references/explorer-prompt.md",
-          "destination": "references/explorer-prompt.md",
-          "sourceSha256": "6300128385ee940fd42ecb84b0e623435440a2dc283eae54ee4a52ba56947ba1",
-          "sourceNormalizedSha256": "9d1e1c1255dab8b8e34e726974c508725e2338c995622d8ab1b4b23eb3f89b66"
+          "sourceSha256": "23d5cc79a449b9838242e7af5563aa8a4f0417bab136bbcc054b4bebc7284680",
+          "sourceNormalizedSha256": "811260e51e99bf40971e69053d171d779ed22ec8a9d002c2a80e11ad8c984ccd"
         }
       ],
       "inventorySource": "skills/how/SKILL.md"
@@ -411,79 +398,12 @@
     {
       "name": "why",
       "disposition": "adapt",
-      "coordinatesSubagents": true,
       "mappings": [
         {
           "source": "skills/why/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "144d42e7712723d763e607bc0a969e5f1cdf83ec7228519d87677cc534571bed",
-          "sourceNormalizedSha256": "7c70f1bb7566e3b551c5d91908578aa84823ddb88a5be1a386d388af1178c0d8"
-        },
-        {
-          "source": "skills/why/references/epistemics.md",
-          "destination": "references/epistemics.md",
-          "sourceSha256": "d54a2361b2d5973bc3fe2edf62f446d87935974d4b40d47f23b9529f956ca758",
-          "sourceNormalizedSha256": "5b9c8556c6283abcf51a7c356560645a22fca1a8c028e8ab8fd42184c66fd370"
-        },
-        {
-          "source": "skills/why/references/investigator-prompt.md",
-          "destination": "references/investigator-prompt.md",
-          "sourceSha256": "c44afba186f899094f3694e6c9d6de5d14ff7c4ce28b787a9f50fc789c9a7fc3",
-          "sourceNormalizedSha256": "17e6271777037068fccb9704d8f43e48edb39f7ff2ca4054168dcce46ba7fd18"
-        },
-        {
-          "source": "skills/why/references/source-playbook.md",
-          "destination": "references/source-playbook.md",
-          "sourceSha256": "9ae9dcb9d09111c9facc68510331c5aba4aed9b1b057314ff1fc0e166ad3993a",
-          "sourceNormalizedSha256": "e445d814a535e5a7b51a95e009312d912b076bfd80cfdd11ecaa8c2b5ff8154a"
-        },
-        {
-          "source": "skills/why/references/synthesizer-prompt.md",
-          "destination": "references/synthesizer-prompt.md",
-          "sourceSha256": "11c62671aa7b7a6e3d36929ffe2b59bf95e6ca664eee4d93e6ee527dd3390ddb",
-          "sourceNormalizedSha256": "11c62671aa7b7a6e3d36929ffe2b59bf95e6ca664eee4d93e6ee527dd3390ddb"
-        },
-        {
-          "source": "skills/why/references/sources/code-archaeology.md",
-          "destination": "references/sources/code-archaeology.md",
-          "sourceSha256": "a4a3970e9db448054aed676f3f7feeee667b4b69f0bd57c8fd72b751be687cc7",
-          "sourceNormalizedSha256": "a4a3970e9db448054aed676f3f7feeee667b4b69f0bd57c8fd72b751be687cc7"
-        },
-        {
-          "source": "skills/why/references/sources/databricks.md",
-          "destination": "references/sources/databricks.md",
-          "sourceSha256": "236ede7aab6454662a992db088a5393537a5233a4c26719c93188f9e174488f6",
-          "sourceNormalizedSha256": "cab3ca9d20288ea231d17d8b24bcafc4b446ea61276e8d5a61b467c809f52196"
-        },
-        {
-          "source": "skills/why/references/sources/datadog.md",
-          "destination": "references/sources/datadog.md",
-          "sourceSha256": "b139faac5dc11b8f26c8255dce6033c1a6ac143b038d3dd103f2034c5dbec9cd",
-          "sourceNormalizedSha256": "a58cb14a83b6e89080874c5de8433c61efeb80f385290c8316691d02c5442f96"
-        },
-        {
-          "source": "skills/why/references/sources/incident-postmortem.md",
-          "destination": "references/sources/incident-postmortem.md",
-          "sourceSha256": "bf2661f1a81c37700884a45b77d6289be0c802b065febced31990e6564510839",
-          "sourceNormalizedSha256": "bf2661f1a81c37700884a45b77d6289be0c802b065febced31990e6564510839"
-        },
-        {
-          "source": "skills/why/references/sources/linear.md",
-          "destination": "references/sources/linear.md",
-          "sourceSha256": "01304e7f1badfcfb78babbb0edcadeb3cc8dd3f713793420cdff24ba190f907c",
-          "sourceNormalizedSha256": "dfaff76c78feab2c42d2da6cc34f0b79bee9a2b7e3bcf59668876a23eda99935"
-        },
-        {
-          "source": "skills/why/references/sources/notion.md",
-          "destination": "references/sources/notion.md",
-          "sourceSha256": "3bcfa695c49dfad4ac036d5d7181c12585f55ac04f1936198d16ab75a2788997",
-          "sourceNormalizedSha256": "4f2dc1f9b17436ca07a6cfa6ea669d0b612f7289a388c9cb12b678da5206ec27"
-        },
-        {
-          "source": "skills/why/references/sources/sentry.md",
-          "destination": "references/sources/sentry.md",
-          "sourceSha256": "2d4f83048eac1df530b399e2aed75dd7c9c18577b7665420aaeb96d0ceb0b702",
-          "sourceNormalizedSha256": "b6e100c79e2a3ac4a2c9d95dea9f23a3f2ac4ef40f7ef01181c22946fd8215ec"
+          "sourceSha256": "6b65b3180f1f1bd3b696d7933daf900747410c82931d220a3f57a98addb1c0fd",
+          "sourceNormalizedSha256": "b0b353234d1f507ca7c52a2717081ceb3d1a163a312781bf61e1c059334f8cca"
         }
       ],
       "inventorySource": "skills/why/SKILL.md"
@@ -496,8 +416,8 @@
         {
           "source": "skills/teach/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "bd286e5a6290673be2cd28aef7af2ec7f1fb138e6bce156ea657368c7e7fc8a4",
-          "sourceNormalizedSha256": "3cf9d4917c8cdc3ec37865d1d800f04cdf0a75473180715a16232431f6fa1443"
+          "sourceSha256": "2c17f3c0a79536ca2fa3c20983def027ffd8abb4063d9bb3c97778b77557600d",
+          "sourceNormalizedSha256": "24988eca6d803422c9e7031e129b3754a487290a65cee36bef0787202ece7138"
         }
       ],
       "inventorySource": "skills/teach/SKILL.md"
@@ -510,8 +430,8 @@
         {
           "source": "skills/recall/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "b0ceb996259c3404532f61e4b010df4e3d80d7ddbed85b3c302895723eb62a89",
-          "sourceNormalizedSha256": "8c24da2160677315c3ffe5fd6e377eeb850923d7d9f4d06c76ab30b66f318c11"
+          "sourceSha256": "1f4eda450650a7bd3948f44489a94f6c692f6a14ab9ce56ab9ed6f60c50e2258",
+          "sourceNormalizedSha256": "498961ec8f967dc9c42ea7f9e55aa0cd92657b124ce1123040f66d17e4d2a886"
         }
       ],
       "inventorySource": "skills/recall/SKILL.md"
@@ -524,8 +444,8 @@
         {
           "source": "skills/blast-radius/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "2e10745b97f5862323dcda3b29ca60d56b5c3c98e37020085d26b48efbe0a436",
-          "sourceNormalizedSha256": "7b3d0afb77fc1090e27e22844fc1d8bbcd527714f84de535700b245b92d0853b"
+          "sourceSha256": "4248d03e22365207d2e5f90c9542720f80a88a6b42fd542ef88dde3cf9f9223f",
+          "sourceNormalizedSha256": "e68302f9c27d817a58cf7f6bd087064e81ff98ca6d9376365ce128f715f1f76e"
         }
       ],
       "inventorySource": "skills/blast-radius/SKILL.md"
@@ -533,31 +453,12 @@
     {
       "name": "architect",
       "disposition": "adapt",
-      "coordinatesSubagents": true,
       "mappings": [
         {
           "source": "skills/architect/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "31f8e97a52bfa5432edd61f68ade2a8632ef0bacbc2d2a6802d7a0e6821944ac",
-          "sourceNormalizedSha256": "edc861e3b8a924558d76b713e6f3a6d56a7e976626b585360f2ad20f293b2ba1"
-        },
-        {
-          "source": "skills/architect/references/design-red-flags.md",
-          "destination": "references/design-red-flags.md",
-          "sourceSha256": "d0e639e4cc588ec865f930d3a4111faad60987ae36925917e319d7ceca7c69ce",
-          "sourceNormalizedSha256": "d0e639e4cc588ec865f930d3a4111faad60987ae36925917e319d7ceca7c69ce"
-        },
-        {
-          "source": "skills/architect/references/rationale-template.md",
-          "destination": "references/rationale-template.md",
-          "sourceSha256": "0cedfccdc7b47fc881febd5a8293eecbc542c20f8df825639904a8102d2eb5d3",
-          "sourceNormalizedSha256": "ab196d726f4ecd879952623d2cf7667a83440141bc301f747f03433c1da8b085"
-        },
-        {
-          "source": "skills/architect/references/runner-prompt.md",
-          "destination": "references/runner-prompt.md",
-          "sourceSha256": "21dd5314aab778c5007228027a4591d97693fbec6ab86524037772b63f40948e",
-          "sourceNormalizedSha256": "21dd5314aab778c5007228027a4591d97693fbec6ab86524037772b63f40948e"
+          "sourceSha256": "aea83d7aa109eb73402182701b14c289844663ad9c8f959fedbef2df66787ce0",
+          "sourceNormalizedSha256": "911ec3142846759b5a63d1a04829b260ef19196b26e596b18e2fc0a316d848a8"
         }
       ],
       "inventorySource": "skills/architect/SKILL.md"
@@ -570,8 +471,8 @@
         {
           "source": "skills/arena/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "d0adeca6c9b19d43d90ed8f0484f0ddd362f05006d628b8f4cc6c9b55fa4d2b3",
-          "sourceNormalizedSha256": "eb9a74f7a59a456eca06ba3f9a207db5e67c88181027ab3523113dd1164d61c4"
+          "sourceSha256": "04f79ee8239251bc0c8a9e92f895ebe7bff42e785a5f6ef8ed2dc34dae18e85d",
+          "sourceNormalizedSha256": "bed0dff85d1e62b074d15645114afe16b6fb1a0435fb3a619e6f956880670484"
         }
       ],
       "inventorySource": "skills/arena/SKILL.md"
@@ -598,8 +499,8 @@
         {
           "source": "skills/swarm/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "fea6bfbbf21e067a4e2d2ebab034bc3af508118e9df1abc9d2ba040d58a6df3a",
-          "sourceNormalizedSha256": "1c6374fff638b028743b6e066325c92299f6ab6eecf9450a16b4faad621c7415"
+          "sourceSha256": "8558089df5320e4ddf61126ca3d638404341584c8307dd6d20f8984e5ae3bbd1",
+          "sourceNormalizedSha256": "6380ed473d14c37463034feb9e3c0ef7e21d30bb14bd4ad68117701f30a61dba"
         }
       ],
       "inventorySource": "skills/swarm/SKILL.md"
@@ -612,14 +513,14 @@
         {
           "source": "skills/no-comments/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "078ecfe224eafbb017f6476870612838bf6dbe38c0b697e12f0c887d0313f17e",
-          "sourceNormalizedSha256": "e4ec3d1faae0e002ffabf2ab6ab10a515dbd27be223e2440191c3222a86f3846"
+          "sourceSha256": "054a46f2662c725add02d9e0440d8dcb4351f3bd0afcf797acc22a501b527b54",
+          "sourceNormalizedSha256": "fae0b2705b7b9f56f1fbd436fe9aa160ffd13d74589ab4e83a8496034c96afc1"
         },
         {
           "source": "agents/comment-sicko.md",
           "destination": "references/reviewer-prompt.md",
-          "sourceSha256": "3e239e40b7b4b9beb2cf7f3ccc57f2388eb8b69bd1ba8ae888ef87ef6e0e2116",
-          "sourceNormalizedSha256": "a1fb8cd4f1682e03603cabf7535938cb7eda07f0a6b2a3649f513751bccc98df"
+          "sourceSha256": "0fb37221ab2a9159714d38f1528898e82b9758b5750f244bbe2e575bb593a1de",
+          "sourceNormalizedSha256": "2c4b78618819b708cfc4c84e2f368862ae6e2f8be220831c8f2a043e71a8f6e8"
         }
       ],
       "inventorySource": "skills/no-comments/SKILL.md"
@@ -632,8 +533,8 @@
         {
           "source": "skills/show-me-your-work/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "920a8217cbb62f92a2222fb81fc9eab17ecd554a0277e444a95a927195139bd1",
-          "sourceNormalizedSha256": "ae4352bc2e2a6f1162ad7901522bc8d02aae57cc369d973713fd55d902e3e3d8"
+          "sourceSha256": "ec29326ac20515f2941198205bec615320a55b21659692e19650530dbf217bde",
+          "sourceNormalizedSha256": "19fc6bec08584f8be8248103943f194535b24612e722426b100a70f9ddba6e68"
         },
         {
           "source": "skills/show-me-your-work/references/decision-log-template.tsv",
@@ -703,8 +604,8 @@
         {
           "source": "skills/automate-me/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "30b35f3628c4fd8c11af0ada06d14cdc3b28901810caca2480f627d4d21acfbe",
-          "sourceNormalizedSha256": "be21fe5e7ddc20d3153dd57f74dc891592666d208f710872fad615909adf6bf1"
+          "sourceSha256": "ffdb2db6d56b29518f50837d4e5d9194034bb3a767d77eb76efe82351ab1489c",
+          "sourceNormalizedSha256": "b5b3161408d673aecec0bc34ad84112fafbd32eb8bed1b1acc0bd9872f535a1e"
         }
       ],
       "inventorySource": "skills/automate-me/SKILL.md"
@@ -712,37 +613,12 @@
     {
       "name": "reflect",
       "disposition": "adapt",
-      "coordinatesSubagents": true,
       "mappings": [
         {
           "source": "skills/reflect/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "9648df23cabaae99b78ed59cd93b6f35ebbf02105d228e3d0b5c3a3b3419d753",
-          "sourceNormalizedSha256": "09130c2fba9d9389a28b2976c1b36c7b74f41925c97a81da180208f6a04912d0"
-        },
-        {
-          "source": "skills/reflect/references/divergent-reviewer.md",
-          "destination": "references/divergent-reviewer.md",
-          "sourceSha256": "f6030d88e20e906ef5e2d9ba44cb013ce610c49c2fe2ef74c377d32e0dc9e939",
-          "sourceNormalizedSha256": "e67bfde1e65afe4727f968322ad4ffae7cb9325a54d8ae84ac8e5c0f34e1db83"
-        },
-        {
-          "source": "skills/reflect/references/judgment-reviewer.md",
-          "destination": "references/judgment-reviewer.md",
-          "sourceSha256": "38f917619fbf346062d643e0ad6b12fc952d58678dfcbbf42ffcf6d8b9c08307",
-          "sourceNormalizedSha256": "1093c94de62b218d4294750fe55700e8683ad78422cf4883a0bc22ce756200f9"
-        },
-        {
-          "source": "skills/reflect/references/synthesizer.md",
-          "destination": "references/synthesizer.md",
-          "sourceSha256": "6af816963de74d1a1aef4070273c1ff533d2072732e488e159ddc0b299fec3cd",
-          "sourceNormalizedSha256": "55cc5d5cc398a5b51302b6981005ff5a281b9f608f1565cb1cace8df8792d64b"
-        },
-        {
-          "source": "skills/reflect/references/tooling-reviewer.md",
-          "destination": "references/tooling-reviewer.md",
-          "sourceSha256": "f81b8697e7366fbbc18feba52c6e3253a101f751091364ebc4396a1d9b5753b4",
-          "sourceNormalizedSha256": "27e6e01e596febcc07c5626adf72ef31eac6c1c4fe0fa5c2f9af09f316a91967"
+          "sourceSha256": "6f6952f91514dc86257830da93a446c732a1af906f6acd5e5783dc587a29031e",
+          "sourceNormalizedSha256": "58c10c9d80e95a0772588d8c087d4cc40195b05365f8c1e0c14b81208dc7776d"
         }
       ],
       "inventorySource": "skills/reflect/SKILL.md"
@@ -755,8 +631,8 @@
         {
           "source": "skills/figure-it-out/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "bdb23cdbd82a1e6af094b495691c832a6f7f3ab9706ba9edbeb664ef51a726e1",
-          "sourceNormalizedSha256": "dbcafd893f0da68361b61b5406bcda6ba0c97640af9fbf505f65969864c6194d"
+          "sourceSha256": "30693f2510b111128a6bae0d0ac35f97d972a30c0b84364dc87290b9fdc3b699",
+          "sourceNormalizedSha256": "c21db4bce7ea8bdcd97d8f304c9f6bcba537b64631ed884bb93551ce53d92b31"
         }
       ],
       "inventorySource": "skills/figure-it-out/SKILL.md"
@@ -768,8 +644,8 @@
         {
           "source": "skills/setup-pstack/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "df8ad3638a4dca31fb4b43d58056f0299f23ad0530614166d55ef989062b41ec",
-          "sourceNormalizedSha256": "9ace6dc9fcb8aa1e3a113e3a4db0f1933338649452997c4bca12c28b52c138ec"
+          "sourceSha256": "54ff000a23b5c7e2277be11a0ee1d6a2049a64fb1f59027288cf87ffc8759415",
+          "sourceNormalizedSha256": "2333471f93efae1e79ae675c86b16e6098c727d35c0527183ab42f4db0db729b"
         }
       ],
       "inventorySource": "skills/setup-pstack/SKILL.md"
@@ -783,8 +659,8 @@
         {
           "source": "skills/poteto-mode/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "ee1848c973a112026f09ba12ea7a13c1654006e7bf170d1c34bf5d5816bc439b",
-          "sourceNormalizedSha256": "433923b8209794621e7c3c0227a692eb2c47b08af010208fbe33b5100781e3e3"
+          "sourceSha256": "67fd2c54fd25ebfae1e46db62c4b2e54f806a7ea9dfb6c83922de37e9b9635ea",
+          "sourceNormalizedSha256": "a38e897cc90e272211a0491394f1691117d71a96f2712cb0277b629de54fa1f5"
         },
         {
           "source": "skills/poteto-mode/playbooks/authoring-a-skill.md",
@@ -795,38 +671,38 @@
         {
           "source": "skills/poteto-mode/playbooks/autonomous-run.md",
           "destination": "playbooks/autonomous-run.md",
-          "sourceSha256": "e74323411b5a760ffa7393d908d07fed420c68f8dc2aed1267505eaeadf130f2",
-          "sourceNormalizedSha256": "e74323411b5a760ffa7393d908d07fed420c68f8dc2aed1267505eaeadf130f2"
+          "sourceSha256": "613c7b3079779ecfa27e1fb41a082711b5a1207e720b87f75c3aaa9b25aac480",
+          "sourceNormalizedSha256": "613c7b3079779ecfa27e1fb41a082711b5a1207e720b87f75c3aaa9b25aac480"
         },
         {
           "source": "skills/poteto-mode/playbooks/bug-fix.md",
           "destination": "playbooks/bug-fix.md",
-          "sourceSha256": "66e26542dad131cfd7df80ac0cdf81ed4d85e7b5e3f0eb65b933888760c4831f",
-          "sourceNormalizedSha256": "b9f16b229c6d3a1d749896b9abfc982ab8a41b3e6b1efea764a25746d2517474"
+          "sourceSha256": "eef68686ea0128d36979c39ce88f5cd5c248eb4e58f1ca3229692b9902961170",
+          "sourceNormalizedSha256": "7c2f5c144b77aa6baebc72e104e31e1e2d32460cf94b04e73e4a65a6066f13e2"
         },
         {
           "source": "skills/poteto-mode/playbooks/eval.md",
           "destination": "playbooks/eval.md",
-          "sourceSha256": "a93d449a908236afa6645179651844094b1547dbab4e484cffcdda630e4b90bf",
-          "sourceNormalizedSha256": "a93d449a908236afa6645179651844094b1547dbab4e484cffcdda630e4b90bf"
+          "sourceSha256": "369bfda8bf305fb57bf4cabada7862c41dc21f1dc0ad7993cfcd29d0a4d99a68",
+          "sourceNormalizedSha256": "369bfda8bf305fb57bf4cabada7862c41dc21f1dc0ad7993cfcd29d0a4d99a68"
         },
         {
           "source": "skills/poteto-mode/playbooks/feature.md",
           "destination": "playbooks/feature.md",
-          "sourceSha256": "af8ce700b99953741cb547e34308fde0cf6b98ce67e1652c800d0deedf53aba1",
-          "sourceNormalizedSha256": "af8ce700b99953741cb547e34308fde0cf6b98ce67e1652c800d0deedf53aba1"
+          "sourceSha256": "beb7b527049eab12052deac8a32e6ee7f6cf26e7ebffb3c3f5d6cead1ec7df7e",
+          "sourceNormalizedSha256": "beb7b527049eab12052deac8a32e6ee7f6cf26e7ebffb3c3f5d6cead1ec7df7e"
         },
         {
           "source": "skills/poteto-mode/playbooks/hillclimb.md",
           "destination": "playbooks/hillclimb.md",
-          "sourceSha256": "942c1565b75ad02a2cb6230dd7c1ebd87e19f59a00319ebac2b6616007bf018f",
-          "sourceNormalizedSha256": "053d6d0944296515eb36ccab2873321c4d26e0bd01f40c0d7efce65fd1d4c332"
+          "sourceSha256": "a1d71e026d648991646533539939641f33508d5a02340f5041482ddd58116216",
+          "sourceNormalizedSha256": "7851951cfca8da67e346384b003135744760cf65ed48c9919a5f05428f3e8f53"
         },
         {
           "source": "skills/poteto-mode/playbooks/investigation.md",
           "destination": "playbooks/investigation.md",
-          "sourceSha256": "dc66bcf6af3a074fc7f67aa5e12b93ef571a4fb4d8e17f2f1af5ae5359f42e46",
-          "sourceNormalizedSha256": "dc66bcf6af3a074fc7f67aa5e12b93ef571a4fb4d8e17f2f1af5ae5359f42e46"
+          "sourceSha256": "1009fdb6596a9c06cb93e224ec86bfb60226f2c603474c968a4f2c2983e96a69",
+          "sourceNormalizedSha256": "1009fdb6596a9c06cb93e224ec86bfb60226f2c603474c968a4f2c2983e96a69"
         },
         {
           "source": "skills/poteto-mode/playbooks/pause-safely.md",
@@ -837,8 +713,8 @@
         {
           "source": "skills/poteto-mode/playbooks/perf-issue.md",
           "destination": "playbooks/perf-issue.md",
-          "sourceSha256": "c12aa2f82de7651a11676a3d5fea168f539b7f0faaa3a501d279255dd2a469c8",
-          "sourceNormalizedSha256": "a078a3e706ab860614e2ba2af198ba1c55bfcb0e4ff4a9032ab4dd45838a4598"
+          "sourceSha256": "0eb3130e34798cdc0971eb1b3582856cb81023ccab0abeb64301458660be15a1",
+          "sourceNormalizedSha256": "b3042da03f3fdd2b3a94ec787579c7341f4555b206d4f01734a80438f1fa8ba1"
         },
         {
           "source": "skills/poteto-mode/playbooks/prototype.md",
@@ -849,26 +725,26 @@
         {
           "source": "skills/poteto-mode/playbooks/refactoring.md",
           "destination": "playbooks/refactoring.md",
-          "sourceSha256": "0f5dd38113379ea8cf61e2182eca0a7478eea9a869eb40c2dddab3335aeca197",
-          "sourceNormalizedSha256": "0f5dd38113379ea8cf61e2182eca0a7478eea9a869eb40c2dddab3335aeca197"
+          "sourceSha256": "f11ff3c3ff0ea09d3ce2db0a3c11be3a3c11c279c04b83324723d0e0f984755b",
+          "sourceNormalizedSha256": "f11ff3c3ff0ea09d3ce2db0a3c11be3a3c11c279c04b83324723d0e0f984755b"
         },
         {
           "source": "skills/poteto-mode/playbooks/runtime-forensics.md",
           "destination": "playbooks/runtime-forensics.md",
-          "sourceSha256": "3463372b578c28f27c236f2627f09b5c5b1e85e86db7399fb984f3892fb450f5",
-          "sourceNormalizedSha256": "3463372b578c28f27c236f2627f09b5c5b1e85e86db7399fb984f3892fb450f5"
+          "sourceSha256": "79634d9bbc1a6fef3fa5c852c1c723d525f7fab45568e9637121e4afc058405f",
+          "sourceNormalizedSha256": "79634d9bbc1a6fef3fa5c852c1c723d525f7fab45568e9637121e4afc058405f"
         },
         {
           "source": "skills/poteto-mode/playbooks/session-pickup.md",
           "destination": "playbooks/session-pickup.md",
-          "sourceSha256": "d194f2a7ef392c1598ef3f0e3b561370ca25c2c7a78308007af4aa46ada8ee12",
-          "sourceNormalizedSha256": "d194f2a7ef392c1598ef3f0e3b561370ca25c2c7a78308007af4aa46ada8ee12"
+          "sourceSha256": "15a6b61eeb89e2dd66ab8254f7c6807694a06eb103342983a7620f10c942ecf9",
+          "sourceNormalizedSha256": "15a6b61eeb89e2dd66ab8254f7c6807694a06eb103342983a7620f10c942ecf9"
         },
         {
           "source": "skills/poteto-mode/playbooks/trace-forensics.md",
           "destination": "playbooks/trace-forensics.md",
-          "sourceSha256": "ef0bbf79856a4ae1a8993d54c1a1da159cb97623941b652c0069cf75a017e0f5",
-          "sourceNormalizedSha256": "ef0bbf79856a4ae1a8993d54c1a1da159cb97623941b652c0069cf75a017e0f5"
+          "sourceSha256": "a2d5e20b544835755407b9bdd945e2b595d2e5f826b44c438cbadf92e7efd797",
+          "sourceNormalizedSha256": "a2d5e20b544835755407b9bdd945e2b595d2e5f826b44c438cbadf92e7efd797"
         },
         {
           "source": "skills/poteto-mode/playbooks/visual-parity.md",
@@ -879,8 +755,8 @@
         {
           "source": "skills/poteto-mode/playbooks/worktree-cleanup.md",
           "destination": "playbooks/worktree-cleanup.md",
-          "sourceSha256": "be04ae0afe19d4a4da5bcc4e94455f68dbebd1cda6eb0f456ca0d358ecf76c00",
-          "sourceNormalizedSha256": "be04ae0afe19d4a4da5bcc4e94455f68dbebd1cda6eb0f456ca0d358ecf76c00"
+          "sourceSha256": "2d4d3dcc9e4ddff4770c5f2a254c7915e6bbed968861cfa0c3c45bd04f99b3a5",
+          "sourceNormalizedSha256": "2d4d3dcc9e4ddff4770c5f2a254c7915e6bbed968861cfa0c3c45bd04f99b3a5"
         }
       ],
       "inventorySource": "skills/poteto-mode/SKILL.md"
@@ -893,8 +769,8 @@
         {
           "source": "skills/poteto-mode/playbooks/worktree-cleanup.md",
           "destination": "SKILL.md",
-          "sourceSha256": "be04ae0afe19d4a4da5bcc4e94455f68dbebd1cda6eb0f456ca0d358ecf76c00",
-          "sourceNormalizedSha256": "be04ae0afe19d4a4da5bcc4e94455f68dbebd1cda6eb0f456ca0d358ecf76c00"
+          "sourceSha256": "2d4d3dcc9e4ddff4770c5f2a254c7915e6bbed968861cfa0c3c45bd04f99b3a5",
+          "sourceNormalizedSha256": "2d4d3dcc9e4ddff4770c5f2a254c7915e6bbed968861cfa0c3c45bd04f99b3a5"
         },
         {
           "source": "skills/poteto-mode/scripts/worktree-audit.sh",
@@ -912,8 +788,8 @@
         {
           "source": "skills/principle-explain-the-number/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "3c84fbf9a7d9842abcfcd134010782b32092ac3d3fb4aaf9ed5732dca83aa58c",
-          "sourceNormalizedSha256": "accd9146db082fe24da1b3efe48557023559e9383538657fde7404b508dc4ef2"
+          "sourceSha256": "e6a3f00991f4949cf18a0b5c77dd3126ca4402b8553f88c9c7905e577512676e",
+          "sourceNormalizedSha256": "b520bde409ae71435799f4af23fd25d5a041d418e410669694735c6736d78b2c"
         }
       ],
       "inventorySource": "skills/principle-explain-the-number/SKILL.md"
@@ -925,8 +801,8 @@
         {
           "source": "skills/benchmark-checklist/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "ba109e96c8f6c1c391baccf19e5d11e14370df7b3f2605e1572cd565a6c0fca0",
-          "sourceNormalizedSha256": "103a3502d0d28635ee7432bc8afc24b02cba6badfcb641504815b557cbe92161"
+          "sourceSha256": "5efd79495e3eebf3b53814861330fe812458212958f8f009492e866c329161f6",
+          "sourceNormalizedSha256": "82fe73159058cc66a6c9799e7b4f4a05afb3aefca7a2577abc803390bdd6d243"
         }
       ],
       "inventorySource": "skills/benchmark-checklist/SKILL.md"
@@ -964,8 +840,8 @@
         {
           "source": "skills/sharpen/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "563dfc460c605d311e650726288e2f1cbd61eab817db178d6e7e29643e07e7a2",
-          "sourceNormalizedSha256": "28e8d9d25433cbbb34345e76bc5406b28063bf9db3a952a07aeb34ebc21aba59"
+          "sourceSha256": "aac4f8e6a1ffd70e3763314db37d3c2eb0cfea08bc63e98907aca6dae0343031",
+          "sourceNormalizedSha256": "2e025274ca46d6a2d61f6684d36bd0d07f1c74384278ddf482ce363e460e04d4"
         }
       ],
       "inventorySource": "skills/sharpen/SKILL.md"
@@ -1047,8 +923,8 @@
         {
           "source": "skills/statechart/scripts/backends/mermaid.ts",
           "destination": "scripts/backends/mermaid.ts",
-          "sourceSha256": "75704b2704a9399a39479ff704a580d5b9a1d0fede01fe771df28bf799b434b6",
-          "sourceNormalizedSha256": "75704b2704a9399a39479ff704a580d5b9a1d0fede01fe771df28bf799b434b6"
+          "sourceSha256": "ce293d34ce3928d93329bd6d1a889d5722620008dae4339add79ef226c3f9b88",
+          "sourceNormalizedSha256": "ce293d34ce3928d93329bd6d1a889d5722620008dae4339add79ef226c3f9b88"
         },
         {
           "source": "skills/statechart/scripts/backends/plain-text.ts",
@@ -1179,8 +1055,8 @@
         {
           "source": "skills/statechart/scripts/run.ts",
           "destination": "scripts/run.ts",
-          "sourceSha256": "f330e0a3b0a9f8181c2e52252c4a47db3f0a64f79a7cca5490263e33a5f13c72",
-          "sourceNormalizedSha256": "f330e0a3b0a9f8181c2e52252c4a47db3f0a64f79a7cca5490263e33a5f13c72"
+          "sourceSha256": "751d97cfde3c241bfeed8913fc74a7a7cbc6acd3829e37a441016af3eb78f0e0",
+          "sourceNormalizedSha256": "751d97cfde3c241bfeed8913fc74a7a7cbc6acd3829e37a441016af3eb78f0e0"
         },
         {
           "source": "skills/statechart/scripts/statechart",
@@ -1274,6 +1150,10 @@
     {
       "source": "skills/statechart/scripts/package.json",
       "reason": "development-only manifest for the excluded statechart test suite"
+    },
+    {
+      "source": "skills/poteto-mode/worker.md",
+      "reason": "Cursor kickoff pointer and pull-request rules; the portable child-agent rules are extracted into engineering-mode delegation"
     }
   ]
 }

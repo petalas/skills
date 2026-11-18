@@ -16,7 +16,7 @@ export function readChecks({ configFile, config }: { configFile: string; config:
     invariants: config.invariants,
     properties: config.properties,
     deadlock: config.checkDeadlock !== false,
-    written
+    written,
   };
 }
 
@@ -26,14 +26,16 @@ const ENTITIES: { [name: string]: string } = { amp: "&", apos: "'", gt: ">", lt:
 
 const decode = (text: string) =>
   text.replace(/&(#x?)?(\w+);/g, (_, number: string | undefined, name: string) =>
-    number ? String.fromCodePoint(Number.parseInt(name, number === "#x" ? 16 : 10)) : ENTITIES[name]
+    number
+      ? String.fromCodePoint(Number.parseInt(name, number === "#x" ? 16 : 10))
+      : ENTITIES[name],
   );
 
 function parseXml(xml: string) {
   const document: XmlNode = { tag: "", text: "", children: [] };
   const open = [document];
   for (const [, close, tag, empty, text] of xml.matchAll(
-    /<(\/?)([^\s/>?!]+)[^>]*?(\/?)>|<[?!][^>]*>|([^<]+)/g
+    /<(\/?)([^\s/>?!]+)[^>]*?(\/?)>|<[?!][^>]*>|([^<]+)/g,
   )) {
     const parent = open[open.length - 1];
     if (text !== undefined) parent.text += decode(text);
@@ -85,7 +87,7 @@ export function readSany(xml: string): Sany {
 export function readSpec({
   module,
   sany,
-  checks
+  checks,
 }: {
   module: string;
   sany: Sany;

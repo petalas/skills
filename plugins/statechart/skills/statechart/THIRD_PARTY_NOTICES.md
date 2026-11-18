@@ -5,40 +5,40 @@
 This skill includes material copied or adapted from pstack.
 
 - Repository: https://github.com/cursor/plugins
-- Source commit: 4dd1d05818d19792e7cd6e818f1667f95f7e1dbe
-- Source subtree: https://github.com/cursor/plugins/tree/4dd1d05818d19792e7cd6e818f1667f95f7e1dbe/pstack
+- Source commit: 2f87c854fe3e2fcda44ca86b46ede35aad3c46b7
+- Source subtree: https://github.com/cursor/plugins/tree/2f87c854fe3e2fcda44ca86b46ede35aad3c46b7/pstack
 - Source-to-installed-file mappings:
 
 - `skills/statechart/SKILL.md` -> `SKILL.md` (modified)
 - `skills/statechart/references/render.md` -> `references/render.md` (modified)
-- `skills/statechart/scripts/backends/cfg.ts` -> `scripts/backends/cfg.ts` (modified)
+- `skills/statechart/scripts/backends/cfg.ts` -> `scripts/backends/cfg.ts` (unchanged)
 - `skills/statechart/scripts/backends/mermaid.ts` -> `scripts/backends/mermaid.ts` (modified)
-- `skills/statechart/scripts/backends/plain-text.ts` -> `scripts/backends/plain-text.ts` (modified)
-- `skills/statechart/scripts/backends/report.ts` -> `scripts/backends/report.ts` (modified)
-- `skills/statechart/scripts/frontends/config.ts` -> `scripts/frontends/config.ts` (modified)
-- `skills/statechart/scripts/frontends/dot.ts` -> `scripts/frontends/dot.ts` (modified)
-- `skills/statechart/scripts/frontends/marks.ts` -> `scripts/frontends/marks.ts` (modified)
-- `skills/statechart/scripts/frontends/messages.ts` -> `scripts/frontends/messages.ts` (modified)
-- `skills/statechart/scripts/frontends/spec.ts` -> `scripts/frontends/spec.ts` (modified)
+- `skills/statechart/scripts/backends/plain-text.ts` -> `scripts/backends/plain-text.ts` (unchanged)
+- `skills/statechart/scripts/backends/report.ts` -> `scripts/backends/report.ts` (unchanged)
+- `skills/statechart/scripts/frontends/config.ts` -> `scripts/frontends/config.ts` (unchanged)
+- `skills/statechart/scripts/frontends/dot.ts` -> `scripts/frontends/dot.ts` (unchanged)
+- `skills/statechart/scripts/frontends/marks.ts` -> `scripts/frontends/marks.ts` (unchanged)
+- `skills/statechart/scripts/frontends/messages.ts` -> `scripts/frontends/messages.ts` (unchanged)
+- `skills/statechart/scripts/frontends/spec.ts` -> `scripts/frontends/spec.ts` (unchanged)
 - `skills/statechart/scripts/frontends/trace.ts` -> `scripts/frontends/trace.ts` (unchanged)
-- `skills/statechart/scripts/frontends/value.ts` -> `scripts/frontends/value.ts` (modified)
-- `skills/statechart/scripts/frontends/verdict.ts` -> `scripts/frontends/verdict.ts` (modified)
-- `skills/statechart/scripts/frontends/view.ts` -> `scripts/frontends/view.ts` (modified)
-- `skills/statechart/scripts/ir.ts` -> `scripts/ir.ts` (modified)
-- `skills/statechart/scripts/passes/annotate.ts` -> `scripts/passes/annotate.ts` (modified)
-- `skills/statechart/scripts/passes/label.ts` -> `scripts/passes/label.ts` (modified)
-- `skills/statechart/scripts/passes/lift.ts` -> `scripts/passes/lift.ts` (modified)
-- `skills/statechart/scripts/passes/loop-check.ts` -> `scripts/passes/loop-check.ts` (modified)
-- `skills/statechart/scripts/passes/paths.ts` -> `scripts/passes/paths.ts` (modified)
-- `skills/statechart/scripts/passes/reach.ts` -> `scripts/passes/reach.ts` (modified)
-- `skills/statechart/scripts/passes/region-check.ts` -> `scripts/passes/region-check.ts` (modified)
-- `skills/statechart/scripts/passes/regions.ts` -> `scripts/passes/regions.ts` (modified)
-- `skills/statechart/scripts/pipeline.ts` -> `scripts/pipeline.ts` (modified)
-- `skills/statechart/scripts/run.ts` -> `scripts/run.ts` (modified)
+- `skills/statechart/scripts/frontends/value.ts` -> `scripts/frontends/value.ts` (unchanged)
+- `skills/statechart/scripts/frontends/verdict.ts` -> `scripts/frontends/verdict.ts` (unchanged)
+- `skills/statechart/scripts/frontends/view.ts` -> `scripts/frontends/view.ts` (unchanged)
+- `skills/statechart/scripts/ir.ts` -> `scripts/ir.ts` (unchanged)
+- `skills/statechart/scripts/passes/annotate.ts` -> `scripts/passes/annotate.ts` (unchanged)
+- `skills/statechart/scripts/passes/label.ts` -> `scripts/passes/label.ts` (unchanged)
+- `skills/statechart/scripts/passes/lift.ts` -> `scripts/passes/lift.ts` (unchanged)
+- `skills/statechart/scripts/passes/loop-check.ts` -> `scripts/passes/loop-check.ts` (unchanged)
+- `skills/statechart/scripts/passes/paths.ts` -> `scripts/passes/paths.ts` (unchanged)
+- `skills/statechart/scripts/passes/reach.ts` -> `scripts/passes/reach.ts` (unchanged)
+- `skills/statechart/scripts/passes/region-check.ts` -> `scripts/passes/region-check.ts` (unchanged)
+- `skills/statechart/scripts/passes/regions.ts` -> `scripts/passes/regions.ts` (unchanged)
+- `skills/statechart/scripts/pipeline.ts` -> `scripts/pipeline.ts` (unchanged)
+- `skills/statechart/scripts/run.ts` -> `scripts/run.ts` (unchanged)
 - `skills/statechart/scripts/statechart` -> `scripts/statechart` (unchanged)
-- `skills/statechart/scripts/statechart.ts` -> `scripts/statechart.ts` (modified)
+- `skills/statechart/scripts/statechart.ts` -> `scripts/statechart.ts` (unchanged)
 - `skills/statechart/scripts/tsconfig.json` -> `scripts/tsconfig.json` (unchanged)
-- `skills/statechart/scripts/worker.ts` -> `scripts/worker.ts` (modified)
+- `skills/statechart/scripts/worker.ts` -> `scripts/worker.ts` (unchanged)
 
 MIT License
 

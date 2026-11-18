@@ -40,8 +40,8 @@ for (const section of [
     key: "ACTION_CONSTRAINT",
     plural: "ACTION_CONSTRAINTS",
     field: "actionConstraints",
-    undefinedNoun: "action constraint"
-  }
+    undefinedNoun: "action constraint",
+  },
 ] satisfies Section[]) {
   SECTIONS.set(section.key, section);
   if (section.plural) SECTIONS.set(section.plural, section);
@@ -102,13 +102,13 @@ function tokenizeConfig(text: string, cannot: (line: number, words: string) => E
         if (ch === "\n" || ch === "\r")
           throw cannot(
             start,
-            "A string starts here and does not end on its line. Write \\n for a line break in a string."
+            "A string starts here and does not end on its line. Write \\n for a line break in a string.",
           );
         if (ch === "\0") throw cannot(start, "A string has the character U+0000.");
         if (ch === "\\" && text[j + 1] !== undefined && !'"\\ntrf'.includes(text[j + 1]))
           throw cannot(
             start,
-            `A string has a backslash before ${shown(text[j + 1])}. A string can use only the escapes \\" \\\\ \\n \\t \\r \\f.`
+            `A string has a backslash before ${shown(text[j + 1])}. A string can use only the escapes \\" \\\\ \\n \\t \\r \\f.`,
           );
         j += ch === "\\" ? 2 : 1;
       }
@@ -119,13 +119,13 @@ function tokenizeConfig(text: string, cannot: (line: number, words: string) => E
       if (/^[WS]F_/.test(word))
         throw cannot(
           start,
-          `TLC reads ${word.slice(0, 3)} at the start of a word as a TLA+ keyword, so it cannot read ${word} as a name.`
+          `TLC reads ${word.slice(0, 3)} at the start of a word as a TLA+ keyword, so it cannot read ${word} as a name.`,
         );
       if (!/[A-Za-z]/.test(word) && word !== "_") {
         if (/\D/.test(word))
           throw cannot(
             start,
-            `TLC splits ${word} into ${word.match(/\d+|_/g)?.join(" ")}, because a name needs a letter.`
+            `TLC splits ${word} into ${word.match(/\d+|_/g)?.join(" ")}, because a name needs a letter.`,
           );
         if (Number(word) > 2147483647)
           throw cannot(start, `TLC cannot read a number above 2147483647, such as ${word}.`);
@@ -160,8 +160,8 @@ export function readConfig({ file, text }: { file: string; text: string }): Conf
       defer(
         refuse(
           t.line,
-          `The ${undefinedNoun} ${t.image} specified in the configuration file is not defined in the specification.`
-        )
+          `The ${undefinedNoun} ${t.image} specified in the configuration file is not defined in the specification.`,
+        ),
       );
   };
   const name = (t: Token, what: string) => {
@@ -184,8 +184,8 @@ export function readConfig({ file, text }: { file: string; text: string }): Conf
       defer(
         cannot(
           t.line,
-          `TLC would read ${t.image} as a value. A value is a name, a number, a string, or a set in braces.`
-        )
+          `TLC would read ${t.image} as a value. A value is a name, a number, a string, or a set in braces.`,
+        ),
       );
   };
   const constant = (t: Token, loc: number) => {
@@ -211,7 +211,7 @@ export function readConfig({ file, text }: { file: string; text: string }): Conf
       if (t.image !== ")")
         throw refuse(
           loc,
-          "TLC gives no reason here. An operator's arguments are one or more values in ( ), with commas between them."
+          "TLC gives no reason here. An operator's arguments are one or more values in ( ), with commas between them.",
         );
       t = next();
     }
@@ -232,9 +232,9 @@ export function readConfig({ file, text }: { file: string; text: string }): Conf
     invariants: [],
     properties: [],
     constraints: [],
-    actionConstraints: []
+    actionConstraints: [],
   };
-  for (let t = next(); t !== eof; ) {
+  for (let t = next(); t !== eof;) {
     const keyword = t;
     const section = SECTIONS.get(keyword.image);
     if (!section) throw refuse(t.line, "It was expecting a keyword, but did not find it.");
@@ -252,7 +252,7 @@ export function readConfig({ file, text }: { file: string; text: string }): Conf
       if (t === eof)
         throw refuse(
           keyword.line,
-          `The keyword ${keyword.image} was not followed by an identifier.`
+          `The keyword ${keyword.image} was not followed by an identifier.`,
         );
       if (field === "checkDeadlock" && t.image !== "TRUE" && t.image !== "FALSE")
         throw refuse(t.line, "It was expecting TRUE or FALSE, but did not find it.");

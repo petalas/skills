@@ -35,7 +35,7 @@ import {
   type Stop,
   stateRules,
   type Trace,
-  type Verdict
+  type Verdict,
 } from "./ir.ts";
 import { addPast, deadEnds, finder, lasso, mark } from "./passes/annotate.ts";
 import { pathGraph } from "./passes/paths.ts";
@@ -68,6 +68,7 @@ const TLC_TOOL =
   "http:tla2tools[url=https://github.com/tlaplus/tlaplus/releases/download/v1.7.4/tla2tools.jar,checksum=sha256:936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88]@1.7.4";
 const JAVA_TOOL = "java@temurin-25";
 export const PINNED_FLAGS = ["-workers", "1", "-fp", "0", "-lncheck", "final"];
+const SANY_ERRORS = /^\*\*\* ?(?:Errors|Abort messages|Parse Error)/m;
 
 type ChildResult = {
   status: number | null;
@@ -87,8 +88,8 @@ const runChild = (file: string, args: string[], options: { cwd: string; env: Nod
           status: error ? (typeof error.code === "number" ? error.code : null) : 0,
           stdout,
           stderr,
-          error: typeof error?.code === "string" ? error : undefined
-        })
+          error: typeof error?.code === "string" ? error : undefined,
+        }),
     );
   });
 
@@ -96,8 +97,8 @@ export const killGroup = (pid: number) =>
   new Promise((resolve) =>
     spawn("/bin/sh", ["-c", 'kill -s KILL -- "-$1"', "sh", String(pid)], { stdio: "ignore" }).on(
       "exit",
-      resolve
-    )
+      resolve,
+    ),
   );
 
 export const messageOf = (error: unknown) =>
@@ -119,14 +120,14 @@ const joined = (files: string[]): Output => {
   return {
     *[Symbol.iterator]() {
       for (let f = 0; f < fds.length; f++)
-        for (let pos = 0; pos < sizes[f]; ) {
+        for (let pos = 0; pos < sizes[f];) {
           const buf = Buffer.allocUnsafe(Math.min(PART, sizes[f] - pos));
           const n = fs.readSync(fds[f], buf, 0, buf.length, pos);
           if (!n) break;
           pos += n;
           yield buf.subarray(0, n);
         }
-    }
+    },
   };
 };
 
@@ -148,7 +149,7 @@ function* outputLines(output: Output) {
 }
 
 const messagesOf = (output: Output): Iterable<Part> => ({
-  [Symbol.iterator]: () => readMessages(outputLines(output))
+  [Symbol.iterator]: () => readMessages(outputLines(output)),
 });
 
 type FileResult = {
@@ -161,7 +162,7 @@ type FileResult = {
 const runToFiles = (
   file: string,
   args: string[],
-  { out, ...options }: { out: string; cwd: string; env: NodeJS.ProcessEnv }
+  { out, ...options }: { out: string; cwd: string; env: NodeJS.ProcessEnv },
 ) =>
   new Promise<FileResult>((resolve) => {
     const files = [`${out}.stdout`, `${out}.stderr`];
@@ -179,7 +180,7 @@ const runToFiles = (
         status: error ? null : code,
         stdout: files[0],
         output: joined(files),
-        error
+        error,
       });
     child.on("error", (e) => {
       error = e;
@@ -202,13 +203,13 @@ async function findTlc(cwd: string) {
     const r = await mise("install", JAVA_TOOL, TLC_TOOL);
     if (r.status !== 0)
       throw new Error(
-        `Cannot find TLC: mise install failed: ${r.error?.message ?? r.stderr.trim()}\nOr set TLA2TOOLS to the path of tla2tools.jar, and JAVA to a java binary (Java 11 or later).`
+        `Cannot find TLC: mise install failed: ${r.error?.message ?? r.stderr.trim()}\nOr set TLA2TOOLS to the path of tla2tools.jar, and JAVA to a java binary (Java 11 or later).`,
       );
     found = await where();
   }
   return {
     jar: path.join(found[0].stdout.trim(), "tla2tools.jar"),
-    java: JAVA || found[1].stdout.trim()
+    java: JAVA || found[1].stdout.trim(),
   };
 }
 
@@ -227,6 +228,12 @@ const tail = (r: FileResult) => {
   return kept.join("").trim().split("\n").slice(-30).join("\n");
 };
 
+const firstLines = (text: string) => {
+  const lines = text.trim().split("\n");
+  if (lines.length > 40) lines.splice(40, Infinity, `... ${lines.length - 40} more lines`);
+  return lines.join("\n");
+};
+
 const stopOf = (r: FileResult): Stop => {
   const errors: Part[] = [];
   for (const m of r.error ? [] : messagesOf(r.output))
@@ -238,9 +245,14 @@ const stopOf = (r: FileResult): Stop => {
     )
       errors.push(m);
   if (!errors.length) return { status: r.status, message: tail(r) };
-  const lines = [...plainText(errors)].join("").trim().split("\n");
-  if (lines.length > 40) lines.splice(40, Infinity, `... ${lines.length - 40} more lines`);
-  return { status: r.status, message: lines.join("\n") };
+  return { status: r.status, message: firstLines([...plainText(errors)].join("")) };
+};
+
+const sanyErrors = (r: FileResult) => {
+  if (r.error) return undefined;
+  const text = [...plainText(messagesOf(r.output))].join("");
+  const at = text.search(SANY_ERRORS);
+  return at === -1 ? undefined : firstLines(text.slice(at));
 };
 
 const names = (rules: Rule[], kind: Rule["kind"]) => {
@@ -290,23 +302,36 @@ export async function check(specFile: string, configFile: string): Promise<Check
           "-cp",
           tlc.jar,
           main,
-          ...args
+          ...args,
         ],
         {
           cwd: dir,
           out: path.join(dir, name),
-          env: process.platform === "darwin" ? process.env : { ...process.env, LC_ALL: "C.UTF-8" }
-        }
+          env: process.platform === "darwin" ? process.env : { ...process.env, LC_ALL: "C.UTF-8" },
+        },
       );
     };
     const xml = await runJava(
       "sany",
       "tla2sany.xml.XMLExporter",
       ["-o", "-I", folder, path.resolve(specFile)],
-      ["-XX:TieredStopAtLevel=1"]
+      ["-XX:TieredStopAtLevel=1"],
     );
-    if (xml.status !== 0)
-      throw new Error(`SANY could not read ${specFile} (exit ${xml.status}):\n${tail(xml)}`);
+    if (xml.status !== 0) {
+      const errors = xml.error
+        ? undefined
+        : sanyErrors(
+            await runJava(
+              "sany-errors",
+              "tla2sany.SANY",
+              [path.resolve(specFile)],
+              ["-XX:TieredStopAtLevel=1"],
+            ),
+          );
+      throw new Error(
+        `SANY could not read ${specFile} (exit ${xml.status}):\n${errors ?? tail(xml)}`,
+      );
+    }
     const sany = readSany(fs.readFileSync(xml.stdout, "utf8"));
     const module = path.basename(specFile, ".tla");
     const spec = { ...readSpec({ module, sany, checks }), folder };
@@ -321,7 +346,7 @@ export async function check(specFile: string, configFile: string): Promise<Check
       let first: FileResult | undefined;
       let stop: Stop | undefined;
       const states = { distinct: 0, initial: 0, complete: false, cut: false };
-      for (let k = 1; groups.length; ) {
+      for (let k = 1; groups.length;) {
         const group: Rule[] = [];
         for (const rule of groups[0]) if (!verdicts.has(ruleKey(rule))) group.push(rule);
         if (first && !group.length) {
@@ -341,7 +366,7 @@ export async function check(specFile: string, configFile: string): Promise<Check
           ...PINNED_FLAGS,
           ...(names(group, "deadlock").length ? [] : ["-deadlock"]),
           ...config(name, spec.written, extra),
-          bounded ? "ChartBound" : spec.module
+          bounded ? "ChartBound" : spec.module,
         ]);
         first ??= r;
         const { broke, distinct, initial } = readVerdict(messagesOf(r.output));
@@ -373,7 +398,7 @@ export async function check(specFile: string, configFile: string): Promise<Check
           else groups.splice(0, 1, rest, ...pending);
         } else
           throw new Error(
-            `TLC exited ${r.status} on ${specFile}, but its output names no rule that broke:\n${tail(r)}`
+            `TLC exited ${r.status} on ${specFile}, but its output names no rule that broke:\n${tail(r)}`,
           );
       }
       for (const rule of all) if (!verdicts.has(ruleKey(rule))) decide(rule, "not checked");
@@ -393,7 +418,7 @@ export async function check(specFile: string, configFile: string): Promise<Check
         properties.push({
           ...v,
           bug: v.outcome === "broken" && v.messages ? bugOf(readTrace(v.messages)) : undefined,
-          initialOnly: initialOnly.has(rule.name)
+          initialOnly: initialOnly.has(rule.name),
         });
       }
       return properties;
@@ -407,7 +432,7 @@ export async function check(specFile: string, configFile: string): Promise<Check
       stop: judged.stop,
       states: judged.states,
       messages: messagesOf(judged.first.output),
-      rules: checked
+      rules: checked,
     };
     if (judged.states.distinct <= CHART_STATES) {
       const tag = `chart-${randomBytes(16).toString("hex")}`;
@@ -420,7 +445,7 @@ export async function check(specFile: string, configFile: string): Promise<Check
         "-dump",
         "dot,actionlabels",
         path.join(dir, "graph"),
-        "ChartRun"
+        "ChartRun",
       ]);
       const file = path.join(dir, "graph.dot");
       if (!fs.existsSync(file)) throw failed(drawn);
@@ -457,7 +482,7 @@ export async function check(specFile: string, configFile: string): Promise<Check
           graph,
           paths: undefined,
           properties,
-          drawing
+          drawing,
         };
       }
     }
@@ -473,7 +498,7 @@ export async function check(specFile: string, configFile: string): Promise<Check
       graph: drawn.graph,
       paths,
       properties: propertiesWith(drawn.lasso),
-      drawing: undefined
+      drawing: undefined,
     };
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });

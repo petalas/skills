@@ -19,7 +19,7 @@ import {
   tupleKey,
   unkey,
   type View,
-  type Walk
+  type Walk,
 } from "../ir.ts";
 
 const anyRest: Condition = { kind: "and", otherKeys: [] };
@@ -37,7 +37,7 @@ export function drawRegions(
   { names, shapes, drawnLabels, group, keys, kinds, sizes, sorted, pathSteps, notes }: Labels,
   order: Int32Array,
   found: Bug[],
-  view: View
+  view: View,
 ): Chart {
   const n = shapes.length;
   const m = drawnLabels.length;
@@ -93,7 +93,7 @@ export function drawRegions(
           lead: false,
           repeats: false,
           breaks: [],
-          group: undefined
+          group: undefined,
         };
         objectOf[kind[i]] = o;
         keyOf[kind[i]] = key[i];
@@ -112,13 +112,13 @@ export function drawRegions(
     for (const s of states.values()) {
       if (parents.size && parents.has(tupleKey(s.path)))
         throw new Error(
-          `The view's state() returned ${s.path.join(" / ")} both as a state and as a parent state${name ? ` in ${name}` : ""}. Give that state a child name of its own.`
+          `The view's state() returned ${s.path.join(" / ")} both as a state and as a parent state${name ? ` in ${name}` : ""}. Give that state a child name of its own.`,
         );
       const rules = new Map<string, Rule>();
       for (const i of s.members) for (const rule of tla[i].breaks) rules.set(ruleKey(rule), rule);
       s.breaks = [];
       for (const rule of [...rules.values()].sort(
-        (a, b) => byText(a.name, b.name) || byText(a.kind, b.kind)
+        (a, b) => byText(a.name, b.name) || byText(a.kind, b.kind),
       )) {
         let always = true;
         for (const i of s.members) always &&= hasRule(tla[i].breaks, rule);
@@ -178,7 +178,7 @@ export function drawRegions(
           to: toKey,
           label: move.text,
           condition: anyRest,
-          when: undefined
+          when: undefined,
         });
         continue;
       }
@@ -236,7 +236,7 @@ export function drawRegions(
           to: toKey,
           label: text,
           condition: andHolds,
-          when: parts.length ? (two ? parts[0] : `when ${parts.join(" and ")}`) : undefined
+          when: parts.length ? (two ? parts[0] : `when ${parts.join(" and ")}`) : undefined,
         });
       } else if (fits(orHolds)) {
         const parts: string[] = [];
@@ -246,14 +246,14 @@ export function drawRegions(
           to: toKey,
           label: text,
           condition: orHolds,
-          when: `when ${parts.join(" or ")}`
+          when: `when ${parts.join(" or ")}`,
         });
       } else
         arrows.push({
           from: fromKey,
           to: toKey,
           label: text,
-          condition: { kind: "tuples", otherTuples: ok }
+          condition: { kind: "tuples", otherTuples: ok },
         });
     }
     const steps: ChartStep[] = [];
@@ -262,7 +262,7 @@ export function drawRegions(
         from: objectOf[moves[k].f].path,
         to: objectOf[moves[k].t].path,
         label: a.label,
-        when: a.label.endsWith("]") ? undefined : a.when
+        when: a.label.endsWith("]") ? undefined : a.when,
       });
     regions.push({ name, states: [...states.values()], steps, arrows });
     objects.push(objectOf);
@@ -290,6 +290,6 @@ export function drawRegions(
     quiet: m - sorted.length,
     colors: view.colors ?? {},
     paths,
-    loops
+    loops,
   };
 }

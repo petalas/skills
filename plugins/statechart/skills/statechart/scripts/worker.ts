@@ -12,7 +12,7 @@ const [stage, specFile, configFile, viewFile] = process.argv.slice(2);
 try {
   const view = checkView(
     viewFile ? await import(pathToFileURL(path.resolve(viewFile)).href) : {},
-    inspect
+    inspect,
   );
   const { files, exit } = compile(await check(specFile, configFile), view);
   const draft = path.join(stage, "draft");

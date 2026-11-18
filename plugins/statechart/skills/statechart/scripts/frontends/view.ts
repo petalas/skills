@@ -61,7 +61,7 @@ type Inspect = (value: unknown, options: { breakLength: number }) => string;
 
 export function checkView(
   view: { readonly [name: string]: unknown },
-  inspect: Inspect
+  inspect: Inspect,
 ): CheckedView {
   const literal = (v: unknown) =>
     typeof v === "string" ? JSON.stringify(v) : inspect(v, { breakLength: Infinity });
@@ -69,7 +69,7 @@ export function checkView(
   for (const name of Object.keys(view)) if (!VIEW_EXPORTS.includes(name)) extra.push(name);
   if (extra.length)
     throw new Error(
-      `The view exports ${list(extra)}, which the command does not read. Export only ${list(VIEW_EXPORTS)}.`
+      `The view exports ${list(extra)}, which the command does not read. Export only ${list(VIEW_EXPORTS)}.`,
     );
   const wrong: string[] = [];
   const pick = <T>(name: string, kind: string, fits: (v: unknown) => v is T) => {
@@ -94,7 +94,7 @@ export function checkView(
   }
   if (bad.length)
     throw new Error(
-      `The view's colors give ${list(bad)}. Give each group ${list(THEME_COLORS, "or")}.`
+      `The view's colors give ${list(bad)}. Give each group ${list(THEME_COLORS, "or")}.`,
     );
   const named =
     group &&
@@ -102,7 +102,7 @@ export function checkView(
       const g = group(jsonVars(vars));
       if (g !== undefined && !Object.hasOwn(colors, typeof g === "symbol" ? g : String(g)))
         throw new Error(
-          `The view's group() returned ${literal(g)}, which colors does not name. Give each group a color in colors.`
+          `The view's group() returned ${literal(g)}, which colors does not name. Give each group a color in colors.`,
         );
       return g;
     });
@@ -114,6 +114,6 @@ export function checkView(
     group: named,
     colors,
     title,
-    [checked]: true
+    [checked]: true,
   };
 }

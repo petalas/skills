@@ -1,6 +1,6 @@
 ---
 name: explain-code
-version: 0.2.1
+version: 0.3.0
 disable-model-invocation: true
 description: "Explain code plainly by combining how it works with the evidence for why it has that shape. Use for teaching a change, subsystem, or unfamiliar code path."
 ---
@@ -16,7 +16,7 @@ Model preferences are optional. Read repository-documented model configuration o
 If `how` is unavailable, trace the entry point, call chain, data flow, boundaries, and relevant types directly, then cite exact files and symbols. If `why` is unavailable, inspect read-only git history, tests, code comments, and available local or user-scoped evidence; separate direct rationale from inference and name gaps. These local paths are complete fallbacks, not reasons to stop.
 
 1. Infer why the user is asking: preparing to change the code, reviewing it, debugging it, or onboarding. Use that to choose the few ideas they need first.
-2. Read enough code to orient the request, then invoke whichever of `how` and `why` are installed and relevant. Use the complete local fallbacks above for any missing skill. A small local mechanism may need only the mechanics pass. A subsystem or historical design question usually needs both mechanics and rationale. Keep the rationale sweep scoped unless historical motivation is the main question.
+2. Read enough code to orient the request, then invoke whichever of `how` and `why` are installed and relevant. Use the complete local fallbacks above for any missing skill. A small local mechanism may need only the mechanics pass. A subsystem or historical design question usually needs both mechanics and rationale.
 3. Start with a one- or two-sentence plain definition. Then layer in the runtime flow, the evidence-backed reasons, and the edge cases. Preserve `why`'s confidence language.
 4. Reference concrete files and symbols. Show a small code excerpt or diagram only when it makes the mechanism easier to understand.
 5. For a system with three or more moving parts, build a visual incrementally when a visual materially helps. Add one concept per step instead of presenting one crowded diagram.

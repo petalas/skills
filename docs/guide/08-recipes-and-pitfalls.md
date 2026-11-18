@@ -24,7 +24,7 @@ A misreading shows up in the restatement, where it costs one message to correct.
 Use sharpen: migrate the settings page to the new form library.
 ```
 
-[`sharpen`](../../plugins/sharpen/README.md) makes the task deeper, not bigger. It names what a top professional would do that you did not ask for, the rawest material they would start from, their methods and tools, and what other than you or the agent would show the result is right. Then it rewrites your prompt to ask for exactly that and stops. Read the rewrite, keep the choices that are yours, and send it.
+[`sharpen`](../../plugins/sharpen/README.md) makes the task deeper, not bigger. It names what a top professional would do that you did not ask for, the rawest material they would start from, their methods and tools, and what other than you or the agent would show the result is right. Then it rewrites your prompt to ask for exactly that and stops. The rewrite asks the agent to prototype any choice an experiment can settle and recommend an option from what it observed, and leaves product and preference choices to you. Read the rewrite and send it.
 
 ## Investigate before fixing
 

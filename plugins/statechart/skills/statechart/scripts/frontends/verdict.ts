@@ -10,13 +10,13 @@ const NAMED = new Map<number, ["invariant" | "property", RegExp]>([
   [EC.TLC_INVARIANT_VIOLATED_INITIAL, ["invariant", /^Invariant (.+) is violated by the initial/]],
   [EC.TLC_INVARIANT_VIOLATED_BEHAVIOR, ["invariant", /^Invariant (.+) is violated\.$/m]],
   [EC.TLC_PROPERTY_VIOLATED_INITIAL, ["property", /^Property (.+) is violated by the initial/]],
-  [EC.TLC_ACTION_PROPERTY_VIOLATED_BEHAVIOR, ["property", /^Action property (.+) is violated\.$/m]]
+  [EC.TLC_ACTION_PROPERTY_VIOLATED_BEHAVIOR, ["property", /^Action property (.+) is violated\.$/m]],
 ]);
 
 const DISTINCT = new Map<number, RegExp>([
   [EC.TLC_INIT_GENERATED1, /(\d+) distinct states? generated/],
   [EC.TLC_INIT_GENERATED2, /with (\d+) of them distinct/],
-  [EC.TLC_STATS, /(\d+) distinct states found/]
+  [EC.TLC_STATS, /(\d+) distinct states found/],
 ]);
 
 export function readVerdict(messages: Iterable<Part>) {

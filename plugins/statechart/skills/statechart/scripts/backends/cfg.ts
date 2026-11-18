@@ -14,7 +14,7 @@ export const boundRun = (module: string) =>
     `ChartTLC == INSTANCE TLC`,
     `ChartNaturals == INSTANCE Naturals`,
     `ChartBound == ChartNaturals!<(ChartTLC!TLCGet("distinct"), ${RERUN_STATES})`,
-    `====`
+    `====`,
   ].join("\n");
 
 export function chartRun({ module, variables, invariants }: Spec, tag: string) {
@@ -28,6 +28,6 @@ export function chartRun({ module, variables, invariants }: Spec, tag: string) {
     `ChartBudget == ChartNaturals!<=(ChartTLC!TLCGet("distinct"), ${CHART_STATES})`,
     `ChartBroken == ${every.join("")}{}`,
     `ChartMark == ChartBroken = {} \\/ ChartTLC!PrintT(<<"${tag}", <<${variables.join(", ")}>>, ChartBroken>>)`,
-    `====`
+    `====`,
   ].join("\n");
 }

@@ -53,7 +53,7 @@ export function parseDot(input: Lines): Graph {
       steps.set(edge.slice(1).join(" "), {
         from: own(edge[1]),
         to: own(edge[2]),
-        action: own(edge[3])
+        action: own(edge[3]),
       });
       continue;
     }
@@ -62,13 +62,13 @@ export function parseDot(input: Lines): Graph {
       states.set(own(node[1]), {
         vars: parseState(unescapeDot(node[2]), parsed),
         start: !!node[3],
-        breaks: []
+        breaks: [],
       });
   }
   for (const loose of steps.values())
     if (!states.has(loose.from) || !states.has(loose.to))
       throw new Error(
-        `The TLC graph dump has a step ${loose.action} to or from a state that it does not list.`
+        `The TLC graph dump has a step ${loose.action} to or from a state that it does not list.`,
       );
   return { states, steps: [...steps.values()] };
 }

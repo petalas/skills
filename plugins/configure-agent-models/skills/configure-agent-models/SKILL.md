@@ -1,6 +1,6 @@
 ---
 name: configure-agent-models
-version: 0.3.0
+version: 0.4.0
 disable-model-invocation: true
 description: Record host-neutral model and reasoning preferences for internal agent roles using only choices available in the current environment.
 ---
@@ -26,13 +26,10 @@ Start a new file with these roles:
 - performance investigation
 - judgment and prose
 - design candidates
-- architect candidates
 - independent judge
 - review lenses
-- synthesis
-- bulk source reading
 
-Do not add a role until a consumer skill documents that role. When a consumer is unavailable, keep its role out of a new file rather than implying the preference is active. Remove a role from an existing file only when it is confirmed retired, not merely because its optional consumer is currently unavailable. List any proposed removals before confirmation.
+Do not add a role until a consumer skill documents that role. When a consumer is unavailable, keep its role out of a new file rather than implying the preference is active. Remove a role from an existing file only when it is confirmed retired, not merely because its optional consumer is currently unavailable. `architect candidates`, `synthesis`, and `bulk source reading` are retired: `architect` now hands large designs to `arena`, and `why`, `how`, and `reflect` no longer route subagents by role. List any proposed removals before confirmation.
 
 ## 3. Choose reasoning and confirm the mapping
 
@@ -40,7 +37,7 @@ Show the current reasoning profile and offer the profiles the host actually supp
 
 Show every role, its model choices, and the effective reasoning profile. Mark unavailable identifiers and unsupported model/profile pairs. Let the user accept the mapping or choose from confirmed models and profiles plus `inherit-parent` and `auto`.
 
-`design candidates`, `architect candidates`, and `review lenses` may contain lists. Panel consumers normally run one internal subagent per entry, including aliases. `adversarial-review` retains at least two review passes. `reflect` always uses its three named lenses: map entries in order, inherit missing entries, and report surplus entries as unused. `independent judge` may be a pool, but its consumer selects one entry. Prefer model-family diversity for design panels and independent review when the host supports it. `architect candidates` overrides `design candidates` for architecture work. Other roles use a single model choice.
+`design candidates` and `review lenses` may contain lists. Panel consumers normally run one internal subagent per entry, including aliases. `adversarial-review` retains at least two review passes. `independent judge` may be a pool, but its consumer selects one entry from a vendor other than the parent model's, so order it by preference. Prefer model diversity for design panels and independent review when the host supports it. Other roles use a single model choice.
 
 ## 4. Validate and write
 
@@ -57,11 +54,8 @@ This file configures internal subagent roles. Skills fall back to the parent mod
 - performance investigation: inherit-parent
 - judgment and prose: inherit-parent
 - design candidates: inherit-parent
-- architect candidates: inherit-parent
 - independent judge: inherit-parent
 - review lenses: inherit-parent
-- synthesis: inherit-parent
-- bulk source reading: inherit-parent
 ```
 
 Keep provider-specific identifiers only in the values. Do not add provider-specific tool calls, task flags, or directory assumptions. Never write role lines into always-loaded agent instruction files such as `AGENTS.md`. Keep them in the documented configuration file or `.agents/agent-models.md`. If the documented configuration lives in such a file, propose `.agents/agent-models.md` and let the user decide.

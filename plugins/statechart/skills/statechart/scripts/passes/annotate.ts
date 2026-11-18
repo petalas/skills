@@ -15,7 +15,7 @@ import {
   type Trace,
   type TraceState,
   type Value,
-  valuesOf
+  valuesOf,
 } from "../ir.ts";
 
 export const finder = (graph: Graph, names: string[]) => {
@@ -37,7 +37,7 @@ export function mark(
   marks: Iterable<Mark>,
   names: string[],
   rules: Rule[],
-  find = finder(graph, names)
+  find = finder(graph, names),
 ) {
   const byName = new Map<string, Rule>();
   for (const rule of rules) byName.set(rule.name, rule);
@@ -67,7 +67,7 @@ export function addPast(
   rule: Rule,
   past: Past,
   excludes: boolean,
-  find = finder(graph, names)
+  find = finder(graph, names),
 ) {
   const trace = findTrace(counterexample, names, rule, find);
   const end = trace.length - 1;
@@ -99,7 +99,7 @@ export function lasso(
   graph: Graph,
   trace: Trace,
   names: string[],
-  find = finder(graph, names)
+  find = finder(graph, names),
 ): Lasso | undefined {
   const { seq, loop } = findLoop(trace, names, find);
   const start = seq[0]?.id;
@@ -123,6 +123,6 @@ export function lasso(
     start,
     path: route,
     loop,
-    stutters
+    stutters,
   };
 }

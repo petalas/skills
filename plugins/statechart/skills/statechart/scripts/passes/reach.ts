@@ -10,7 +10,7 @@ import {
   ruleKey,
   sortBy,
   type State,
-  type Walk
+  type Walk,
 } from "../ir.ts";
 
 export function walk(graph: Graph): Walk {
@@ -94,7 +94,7 @@ export function walk(graph: Graph): Walk {
     depth,
     via,
     reached: reached.subarray(0, size),
-    starts
+    starts,
   };
 }
 

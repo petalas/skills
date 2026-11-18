@@ -36,7 +36,7 @@ let specFile;
 try {
   const args = parseArgs({
     allowPositionals: true,
-    options: { config: { type: "string" }, view: { type: "string" }, out: { type: "string" } }
+    options: { config: { type: "string" }, view: { type: "string" }, out: { type: "string" } },
   });
   flags = args.values;
   [specFile] = args.positionals;
@@ -63,18 +63,18 @@ try {
     if (codeOf(error) !== "ENOENT")
       throw new Error(
         `${out} cannot be the output folder. ${messageOf(error)}. Pass --out with a new folder.`,
-        { cause: error }
+        { cause: error },
       );
     if (fs.lstatSync(out, { throwIfNoEntry: false }))
       throw new Error(
         `${out} cannot be the output folder. It is a broken link. Pass --out with a new folder.`,
-        { cause: error }
+        { cause: error },
       );
     dest = path.resolve(out);
   }
   if (entries.length)
     throw new Error(
-      `${out} is not empty. It has ${entries.sort()[0]}. The command writes only to a new or empty folder. Pass --out with a new folder.`
+      `${out} is not empty. It has ${entries.sort()[0]}. The command writes only to a new or empty folder. Pass --out with a new folder.`,
     );
 
   let base = path.dirname(dest);
@@ -94,7 +94,7 @@ try {
           "--allow-read",
           "--allow-write",
           "--allow-run",
-          "--allow-env"
+          "--allow-env",
         ]
       : process.execArgv;
     const worker = spawn(
@@ -105,13 +105,13 @@ try {
         stage,
         specFile,
         configFile,
-        ...(flags.view ? [flags.view] : [])
+        ...(flags.view ? [flags.view] : []),
       ],
       {
         detached: true,
         stdio: ["ignore", "inherit", "inherit"],
-        env: { ...process.env, TMPDIR: tmp }
-      }
+        env: { ...process.env, TMPDIR: tmp },
+      },
     );
     janitor = spawn(
       "/bin/sh",
@@ -121,12 +121,12 @@ try {
         "sh",
         String(worker.pid),
         stage,
-        tmp
+        tmp,
       ],
-      { detached: true, stdio: ["pipe", "ignore", "ignore"] }
+      { detached: true, stdio: ["pipe", "ignore", "ignore"] },
     );
     const exited = new Promise<number>((resolve) =>
-      worker.on("exit", (code) => resolve(code ?? 2))
+      worker.on("exit", (code) => resolve(code ?? 2)),
     );
     await Promise.race([stopped, exited]);
     await killGroup(worker.pid as number);
@@ -145,7 +145,7 @@ try {
         if (codeOf(error) !== "ENOTEMPTY" && codeOf(error) !== "EEXIST") throw error;
         throw new Error(
           `${path.join(out, fs.readdirSync(dest).sort()[0])} appeared while the check ran, so the command wrote nothing. Pass --out with a new folder.`,
-          { cause: error }
+          { cause: error },
         );
       }
       process.stdout.write(fs.readFileSync(path.join(dest, "report.md")));

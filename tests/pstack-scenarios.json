@@ -339,5 +339,10 @@
       "otherwise inspect each source yourself",
       "Null results are findings."
     ]
+  },
+  {
+    "name": "statechart ships the scripts its launcher imports",
+    "file": "plugins/statechart/skills/statechart/scripts/statechart.ts",
+    "includes": ["import { killGroup } from \"./kill.ts\";", "\"janitor.ts\""]
   }
 ]

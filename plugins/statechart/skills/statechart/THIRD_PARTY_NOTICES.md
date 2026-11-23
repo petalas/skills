@@ -5,11 +5,10 @@
 This skill includes material copied or adapted from pstack.
 
 - Repository: https://github.com/cursor/plugins
-- Source commit: 2f87c854fe3e2fcda44ca86b46ede35aad3c46b7
-- Source subtree: https://github.com/cursor/plugins/tree/2f87c854fe3e2fcda44ca86b46ede35aad3c46b7/pstack
+- Source commit: 0b46ec399d55f2829e88822998f53b84944837d3
+- Source subtree: https://github.com/cursor/plugins/tree/0b46ec399d55f2829e88822998f53b84944837d3/pstack
 - Source-to-installed-file mappings:
 
-- `skills/statechart/SKILL.md` -> `SKILL.md` (modified)
 - `skills/statechart/references/render.md` -> `references/render.md` (modified)
 - `skills/statechart/scripts/backends/cfg.ts` -> `scripts/backends/cfg.ts` (unchanged)
 - `skills/statechart/scripts/backends/mermaid.ts` -> `scripts/backends/mermaid.ts` (modified)
@@ -25,6 +24,8 @@ This skill includes material copied or adapted from pstack.
 - `skills/statechart/scripts/frontends/verdict.ts` -> `scripts/frontends/verdict.ts` (unchanged)
 - `skills/statechart/scripts/frontends/view.ts` -> `scripts/frontends/view.ts` (unchanged)
 - `skills/statechart/scripts/ir.ts` -> `scripts/ir.ts` (unchanged)
+- `skills/statechart/scripts/janitor.ts` -> `scripts/janitor.ts` (unchanged)
+- `skills/statechart/scripts/kill.ts` -> `scripts/kill.ts` (unchanged)
 - `skills/statechart/scripts/passes/annotate.ts` -> `scripts/passes/annotate.ts` (unchanged)
 - `skills/statechart/scripts/passes/label.ts` -> `scripts/passes/label.ts` (unchanged)
 - `skills/statechart/scripts/passes/lift.ts` -> `scripts/passes/lift.ts` (unchanged)
@@ -39,6 +40,7 @@ This skill includes material copied or adapted from pstack.
 - `skills/statechart/scripts/statechart.ts` -> `scripts/statechart.ts` (unchanged)
 - `skills/statechart/scripts/tsconfig.json` -> `scripts/tsconfig.json` (unchanged)
 - `skills/statechart/scripts/worker.ts` -> `scripts/worker.ts` (unchanged)
+- `skills/statechart/SKILL.md` -> `SKILL.md` (modified)
 
 MIT License
 

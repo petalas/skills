@@ -5,8 +5,8 @@
 This skill includes material copied or adapted from pstack.
 
 - Repository: https://github.com/cursor/plugins
-- Source commit: 2f87c854fe3e2fcda44ca86b46ede35aad3c46b7
-- Source subtree: https://github.com/cursor/plugins/tree/2f87c854fe3e2fcda44ca86b46ede35aad3c46b7/pstack
+- Source commit: 0b46ec399d55f2829e88822998f53b84944837d3
+- Source subtree: https://github.com/cursor/plugins/tree/0b46ec399d55f2829e88822998f53b84944837d3/pstack
 - Source-to-installed-file mappings:
 
 - `skills/principle-separate-before-serializing-shared-state/SKILL.md` -> `SKILL.md` (modified)

@@ -19,7 +19,7 @@ const repositoryRoot = resolve(scriptDirectory, "..");
 const pstackRoot = resolve(
   process.env.PSTACK_SOURCE_ROOT ?? resolve(repositoryRoot, "..", "plugins", "pstack")
 );
-const sourceCommit = "2f87c854fe3e2fcda44ca86b46ede35aad3c46b7";
+const sourceCommit = "0b46ec399d55f2829e88822998f53b84944837d3";
 const [name, sourceRelative, ...additionalSourcePaths] = process.argv.slice(2);
 
 if (!name || !sourceRelative) {

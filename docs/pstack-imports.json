@@ -1,7 +1,7 @@
 {
   "sourceRepository": "https://github.com/cursor/plugins",
-  "sourceCommit": "2f87c854fe3e2fcda44ca86b46ede35aad3c46b7",
-  "sourcePluginVersion": "0.15.43",
+  "sourceCommit": "0b46ec399d55f2829e88822998f53b84944837d3",
+  "sourcePluginVersion": "0.15.46",
   "license": "MIT",
   "copyright": "Copyright (c) 2026 Lauren Tan",
   "licenseSourceSha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
@@ -471,8 +471,8 @@
         {
           "source": "skills/arena/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "04f79ee8239251bc0c8a9e92f895ebe7bff42e785a5f6ef8ed2dc34dae18e85d",
-          "sourceNormalizedSha256": "bed0dff85d1e62b074d15645114afe16b6fb1a0435fb3a619e6f956880670484"
+          "sourceSha256": "24366948a9546dcb7dfc15a5cf7a4571edd917a8c1efef060b458a0fad608053",
+          "sourceNormalizedSha256": "23f7e55fea5d8524d6b62bc6d9ddd97fa238252ec3f1e6f4ffd9871b3ccfe578"
         }
       ],
       "inventorySource": "skills/arena/SKILL.md"
@@ -644,8 +644,8 @@
         {
           "source": "skills/setup-pstack/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "54ff000a23b5c7e2277be11a0ee1d6a2049a64fb1f59027288cf87ffc8759415",
-          "sourceNormalizedSha256": "2333471f93efae1e79ae675c86b16e6098c727d35c0527183ab42f4db0db729b"
+          "sourceSha256": "9347e6a17d41c92fd9d57e689c63d81defbd63df18dbcd5e9858ab03de5994ea",
+          "sourceNormalizedSha256": "c18db1d59ed623cfcb464b3e735818898b19307387f5baeacc73ce0059f2cea5"
         }
       ],
       "inventorySource": "skills/setup-pstack/SKILL.md"
@@ -659,8 +659,8 @@
         {
           "source": "skills/poteto-mode/SKILL.md",
           "destination": "SKILL.md",
-          "sourceSha256": "67fd2c54fd25ebfae1e46db62c4b2e54f806a7ea9dfb6c83922de37e9b9635ea",
-          "sourceNormalizedSha256": "a38e897cc90e272211a0491394f1691117d71a96f2712cb0277b629de54fa1f5"
+          "sourceSha256": "7aa026dc1fad7db0ea1ff39171e6b768ee99d03a7f46d0b9cd38973511251d81",
+          "sourceNormalizedSha256": "2960918be62b6ad987d81fb53f6526a74a7696219a4189ed723c07c403bcdf17"
         },
         {
           "source": "skills/poteto-mode/playbooks/authoring-a-skill.md",
@@ -903,12 +903,6 @@
       "disposition": "adapt",
       "mappings": [
         {
-          "source": "skills/statechart/SKILL.md",
-          "destination": "SKILL.md",
-          "sourceSha256": "010b7b4532406739b1c3a426d1a45f02bb618a42561fc96b3976e064a7f8384d",
-          "sourceNormalizedSha256": "818c62c5d8110983b73d643c0dcdca28db392bc240868a3b9b9091654474e36b"
-        },
-        {
           "source": "skills/statechart/references/render.md",
           "destination": "references/render.md",
           "sourceSha256": "8cca446eb0c8f87f2ef7b97c4b149f59aacdc153134b4217c4bcde09b10ac3c4",
@@ -947,8 +941,8 @@
         {
           "source": "skills/statechart/scripts/frontends/dot.ts",
           "destination": "scripts/frontends/dot.ts",
-          "sourceSha256": "4eef9ec848557dcd01ca8dbbec75b71c0653c1b73583108bafbb6f559f6d677b",
-          "sourceNormalizedSha256": "4eef9ec848557dcd01ca8dbbec75b71c0653c1b73583108bafbb6f559f6d677b"
+          "sourceSha256": "cd2e681ff58c759ddeaa17c2f3d4af1f0c3e71273566be555187b5d0e7767dac",
+          "sourceNormalizedSha256": "cd2e681ff58c759ddeaa17c2f3d4af1f0c3e71273566be555187b5d0e7767dac"
         },
         {
           "source": "skills/statechart/scripts/frontends/marks.ts",
@@ -997,6 +991,18 @@
           "destination": "scripts/ir.ts",
           "sourceSha256": "5602beca4e4ac08421cfa07e4da989f0e75439f1d136cc923226909e771dc7ff",
           "sourceNormalizedSha256": "5602beca4e4ac08421cfa07e4da989f0e75439f1d136cc923226909e771dc7ff"
+        },
+        {
+          "source": "skills/statechart/scripts/janitor.ts",
+          "destination": "scripts/janitor.ts",
+          "sourceSha256": "defac41e4cbfca3044c5078c544a0667f857a610c500c5ec96cb3bfaeec7120b",
+          "sourceNormalizedSha256": "defac41e4cbfca3044c5078c544a0667f857a610c500c5ec96cb3bfaeec7120b"
+        },
+        {
+          "source": "skills/statechart/scripts/kill.ts",
+          "destination": "scripts/kill.ts",
+          "sourceSha256": "058df69d1184029e55d7e81b4fd37a6dc8557c9208979fb7032482d5ab0db448",
+          "sourceNormalizedSha256": "058df69d1184029e55d7e81b4fd37a6dc8557c9208979fb7032482d5ab0db448"
         },
         {
           "source": "skills/statechart/scripts/passes/annotate.ts",
@@ -1055,8 +1061,8 @@
         {
           "source": "skills/statechart/scripts/run.ts",
           "destination": "scripts/run.ts",
-          "sourceSha256": "751d97cfde3c241bfeed8913fc74a7a7cbc6acd3829e37a441016af3eb78f0e0",
-          "sourceNormalizedSha256": "751d97cfde3c241bfeed8913fc74a7a7cbc6acd3829e37a441016af3eb78f0e0"
+          "sourceSha256": "fb6ec4a1835a15e6e72df28bb932b8df5a4c04c5de6f9c270fd63ff5cd148dc7",
+          "sourceNormalizedSha256": "fb6ec4a1835a15e6e72df28bb932b8df5a4c04c5de6f9c270fd63ff5cd148dc7"
         },
         {
           "source": "skills/statechart/scripts/statechart",
@@ -1067,8 +1073,8 @@
         {
           "source": "skills/statechart/scripts/statechart.ts",
           "destination": "scripts/statechart.ts",
-          "sourceSha256": "1c653f05d0cd0f3298455701f36e3d7d1f837f93e6e642f7c20afb5d613c2d12",
-          "sourceNormalizedSha256": "1c653f05d0cd0f3298455701f36e3d7d1f837f93e6e642f7c20afb5d613c2d12"
+          "sourceSha256": "5d5feff7d78204c828a8e30d531d23419234a81a7149dc3e48efb08dd770d6c1",
+          "sourceNormalizedSha256": "5d5feff7d78204c828a8e30d531d23419234a81a7149dc3e48efb08dd770d6c1"
         },
         {
           "source": "skills/statechart/scripts/tsconfig.json",
@@ -1081,6 +1087,12 @@
           "destination": "scripts/worker.ts",
           "sourceSha256": "1f18ed5ef806982e05e8a40fc217e88257700b28b63cb4acbd647872f85f782b",
           "sourceNormalizedSha256": "1f18ed5ef806982e05e8a40fc217e88257700b28b63cb4acbd647872f85f782b"
+        },
+        {
+          "source": "skills/statechart/SKILL.md",
+          "destination": "SKILL.md",
+          "sourceSha256": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e",
+          "sourceNormalizedSha256": "9966ba9434f742f3cb72b9cf56749405655e850cec57cc18dce5e4bfbe581aeb"
         }
       ],
       "inventorySource": "skills/statechart/SKILL.md"

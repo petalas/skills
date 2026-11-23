@@ -212,9 +212,9 @@ the user handles communication with other people.
 
 ## Pstack provenance
 
-The derived collection uses pstack 0.15.43 at commit
-`2f87c854fe3e2fcda44ca86b46ede35aad3c46b7` as its fixed upstream baseline.
-See [the 0.15.43 port decisions](docs/research/pstack-0.15.43-update.md) for changes and exclusions.
+The derived collection uses pstack 0.15.46 at commit
+`0b46ec399d55f2829e88822998f53b84944837d3` as its fixed upstream baseline.
+See [the 0.15.46 port decisions](docs/research/pstack-0.15.46-update.md) for changes and exclusions.
 Each substantially copied or adapted skill contains Lauren Tan's full MIT
 notice and an exact source-path table inside its installed directory. See
 [the import manifest](docs/pstack-imports.json) and the

@@ -47,7 +47,7 @@ Apply separate before serializing shared state. Give each writer its own worktre
 - [`principle-explain-the-number`](../../plugins/principle-explain-the-number/README.md) names what limits a measured number and rules out that it measured something else before anyone trusts or reports it. [`benchmark-checklist`](../../plugins/benchmark-checklist/README.md) turns it into seven questions answered from real runs.
 - [`principle-guard-the-context-window`](../../plugins/principle-guard-the-context-window/README.md) routes bulk reading to internal subagents and keeps compact findings in the main task.
 - [`principle-local-autonomy`](../../plugins/principle-local-autonomy/README.md) proceeds with reversible local work while reserving external actions and communication for the user.
-- [`principle-encode-lessons-in-structure`](../../plugins/principle-encode-lessons-in-structure/README.md) turns repeated advice into a check, type, lint, or script. [`correct`](../../plugins/correct/README.md) applies it to a whole repository.
+- [`principle-encode-lessons-in-structure`](../../plugins/principle-encode-lessons-in-structure/README.md) turns repeated advice into a check, type, lint, or script. [`correct`](../../plugins/correct/README.md) applies it to a whole repository, and [`no-prose`](../../plugins/no-prose/README.md) applies it to existing agent-facing docs.
 
 Do not memorize the list. Return when a task drifts and pick the principle that changes the next decision.
 

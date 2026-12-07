@@ -5,8 +5,8 @@
 This skill includes material copied or adapted from pstack.
 
 - Repository: https://github.com/cursor/plugins
-- Source commit: 0b46ec399d55f2829e88822998f53b84944837d3
-- Source subtree: https://github.com/cursor/plugins/tree/0b46ec399d55f2829e88822998f53b84944837d3/pstack
+- Source commit: aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb
+- Source subtree: https://github.com/cursor/plugins/tree/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack
 - Source-to-installed-file mappings:
 
 - `skills/statechart/references/render.md` -> `references/render.md` (modified)
@@ -26,6 +26,28 @@ This skill includes material copied or adapted from pstack.
 - `skills/statechart/scripts/ir.ts` -> `scripts/ir.ts` (unchanged)
 - `skills/statechart/scripts/janitor.ts` -> `scripts/janitor.ts` (unchanged)
 - `skills/statechart/scripts/kill.ts` -> `scripts/kill.ts` (unchanged)
+- `skills/statechart/scripts/lean/backends/lemma-chart.ts` -> `scripts/lean/backends/lemma-chart.ts` (unchanged)
+- `skills/statechart/scripts/lean/backends/mermaid.ts` -> `scripts/lean/backends/mermaid.ts` (modified)
+- `skills/statechart/scripts/lean/backends/proof-chart.ts` -> `scripts/lean/backends/proof-chart.ts` (modified)
+- `skills/statechart/scripts/lean/backends/report.ts` -> `scripts/lean/backends/report.ts` (modified)
+- `skills/statechart/scripts/lean/Extract.lean` -> `scripts/lean/Extract.lean` (unchanged)
+- `skills/statechart/scripts/lean/frontends/facts.ts` -> `scripts/lean/frontends/facts.ts` (unchanged)
+- `skills/statechart/scripts/lean/frontends/view.ts` -> `scripts/lean/frontends/view.ts` (unchanged)
+- `skills/statechart/scripts/lean/ir.ts` -> `scripts/lean/ir.ts` (modified)
+- `skills/statechart/scripts/lean/passes/attribute.ts` -> `scripts/lean/passes/attribute.ts` (unchanged)
+- `skills/statechart/scripts/lean/passes/blocks.ts` -> `scripts/lean/passes/blocks.ts` (unchanged)
+- `skills/statechart/scripts/lean/passes/budget.ts` -> `scripts/lean/passes/budget.ts` (unchanged)
+- `skills/statechart/scripts/lean/passes/check.ts` -> `scripts/lean/passes/check.ts` (unchanged)
+- `skills/statechart/scripts/lean/passes/contract.ts` -> `scripts/lean/passes/contract.ts` (unchanged)
+- `skills/statechart/scripts/lean/passes/fold.ts` -> `scripts/lean/passes/fold.ts` (unchanged)
+- `skills/statechart/scripts/lean/passes/inline.ts` -> `scripts/lean/passes/inline.ts` (unchanged)
+- `skills/statechart/scripts/lean/passes/mark.ts` -> `scripts/lean/passes/mark.ts` (unchanged)
+- `skills/statechart/scripts/lean/passes/reduce.ts` -> `scripts/lean/passes/reduce.ts` (unchanged)
+- `skills/statechart/scripts/lean/passes/trust.ts` -> `scripts/lean/passes/trust.ts` (unchanged)
+- `skills/statechart/scripts/lean/passes/view-lemmas.ts` -> `scripts/lean/passes/view-lemmas.ts` (unchanged)
+- `skills/statechart/scripts/lean/pipeline.ts` -> `scripts/lean/pipeline.ts` (unchanged)
+- `skills/statechart/scripts/lean/run.ts` -> `scripts/lean/run.ts` (unchanged)
+- `skills/statechart/scripts/lean/toolchain.ts` -> `scripts/lean/toolchain.ts` (unchanged)
 - `skills/statechart/scripts/passes/annotate.ts` -> `scripts/passes/annotate.ts` (unchanged)
 - `skills/statechart/scripts/passes/label.ts` -> `scripts/passes/label.ts` (unchanged)
 - `skills/statechart/scripts/passes/lift.ts` -> `scripts/passes/lift.ts` (unchanged)

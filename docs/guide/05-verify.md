@@ -101,7 +101,7 @@ The generated skill records which code each check covers and the commit where th
 Use statechart to show what the user sees when they edit a note offline.
 ```
 
-[`statechart`](../../plugins/statechart/README.md) checks a TLA+ model with TLC and draws a Mermaid statechart of what the user sees, so the picture and the checked model cannot drift apart. Your rules, such as "you never see Synced while you're offline", become invariants. The chart marks each state that breaks a rule, and the report gives the shortest path to it in plain words. When the model describes code, the agent replays each bug path against the real code before it hands the chart to you.
+[`statechart`](../../plugins/statechart/README.md) checks a TLA+ model with TLC and draws a Mermaid statechart of what the user sees, so the picture and the checked model cannot drift apart. Your rules, such as "you never see Synced while you're offline", become invariants. The chart marks each state that breaks a rule, and the report gives the shortest path to it in plain words. When the model describes code, the agent replays each bug path against the real code before it hands the chart to you. It also compiles a Lean 4 proof into a lemma dependency flowchart and a proof tree that flag unproven gaps, failing steps, native code, and custom axioms.
 
 ## Hand back evidence, not ceremony
 

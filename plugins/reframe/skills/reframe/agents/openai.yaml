@@ -1,0 +1,7 @@
+interface:
+  display_name: "reframe"
+  short_description: "Teach the expert words for what the user is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them."
+  default_prompt: "Use $reframe for this task."
+
+policy:
+  allow_implicit_invocation: false

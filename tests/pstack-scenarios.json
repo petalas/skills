@@ -344,5 +344,72 @@
     "name": "statechart ships the scripts its launcher imports",
     "file": "plugins/statechart/skills/statechart/scripts/statechart.ts",
     "includes": ["import { killGroup } from \"./kill.ts\";", "\"janitor.ts\""]
+  },
+  {
+    "name": "statechart ships the Lean compiler its worker and extractor load",
+    "file": "plugins/statechart/skills/statechart/scripts/worker.ts",
+    "includes": [
+      "import { compileLean } from \"./lean/pipeline.ts\";",
+      "import { extractFacts } from \"./lean/run.ts\";"
+    ]
+  },
+  {
+    "name": "statechart resolves the Lean extractor beside its runner",
+    "file": "plugins/statechart/skills/statechart/scripts/lean/run.ts",
+    "includes": ["path.join(import.meta.dirname, \"Extract.lean\")"]
+  },
+  {
+    "name": "statechart keeps charts local and a Lean view cannot hide a gap",
+    "file": "plugins/statechart/skills/statechart/SKILL.md",
+    "includes": [
+      "Never send a chart or report to anyone else.",
+      "A view can never hide the target theorem",
+      "Lean charts explain proofs and do not replace a standalone build or axiom verification gate."
+    ]
+  },
+  {
+    "name": "evaluation scales to the change and grades deterministically first",
+    "file": "plugins/engineering-mode/skills/engineering-mode/playbooks/eval.md",
+    "includes": [
+      "use only the controls that can change the merge decision",
+      "Pair the variant against an unmodified control arm",
+      "Grade deterministically first, and skip the judge when deterministic checks decide the outcome.",
+      "report intention-to-treat totals over all assigned runs before any per-protocol slice"
+    ],
+    "excludes": ["claude-opus"]
+  },
+  {
+    "name": "no-prose keeps guardrails until real enforcement passes",
+    "file": "plugins/no-prose/skills/no-prose/SKILL.md",
+    "includes": [
+      "Never delete an operational, runtime, or security rule based on a speculative sketch for code you did not inspect or edit.",
+      "Keep operational, risk, and policy guardrails until real enforcing code exists and passes verification."
+    ]
+  },
+  {
+    "name": "no-prose falls back without optional skills or fresh runs",
+    "file": "plugins/no-prose/skills/no-prose/SKILL.md",
+    "includes": [
+      "Otherwise apply its rule directly",
+      "Without it, remove evaluation words, model names, and condition labels from anything a run sees",
+      "stop after Step 2 and list the surviving prose as not evaluated",
+      "With no model from another vendor, score with the probe tests alone and say so."
+    ],
+    "excludes": ["poteto-mode", ".cursor"]
+  },
+  {
+    "name": "no-prose runs ablation arms in temporary copies",
+    "file": "plugins/no-prose/skills/no-prose/SKILL.md",
+    "includes": [
+      "on clean temporary copies of the repository that differ only in the text under test"
+    ],
+    "excludes": ["on clean commits"]
+  },
+  {
+    "name": "reframe cuts every citation it cannot confirm",
+    "file": "plugins/reframe/skills/reframe/SKILL.md",
+    "includes": [
+      "Open every link and confirm it uses the term that way. Cut any citation you can't confirm."
+    ]
   }
 ]

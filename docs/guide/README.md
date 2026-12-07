@@ -31,6 +31,6 @@ That is enough for `engineering-mode` to select a bug-fix workflow. It is also e
 
 ## Provenance
 
-This guide adapts the pstack guide at commit `0b46ec399d55f2829e88822998f53b84944837d3` for host-neutral solo development. The adaptation removes team communication, remote review, shipping, and host-specific instructions. See [the third-party notice](./THIRD_PARTY_NOTICES.md) for source paths and the MIT license.
+This guide adapts the pstack guide at commit `aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb` for host-neutral solo development. The adaptation removes team communication, remote review, shipping, and host-specific instructions. See [the third-party notice](./THIRD_PARTY_NOTICES.md) for source paths and the MIT license.
 
 Next: [Start from the outcome](./01-entry-point.md).

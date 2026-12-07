@@ -1,0 +1,27 @@
+{
+  "name": "reframe",
+  "version": "0.1.0",
+  "description": "Teach the expert words for what the user is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them.",
+  "author": {
+    "name": "Nick Petalas",
+    "email": "webmasternikos@gmail.com",
+    "url": "https://github.com/petalas"
+  },
+  "homepage": "https://github.com/petalas/skills",
+  "repository": "https://github.com/petalas/skills",
+  "bugs": "https://github.com/petalas/skills/issues",
+  "license": "MIT",
+  "keywords": ["agent-skill", "solo-developer", "reframe"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "reframe",
+    "shortDescription": "Teach the expert words for what the user is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them.",
+    "longDescription": "Teach the expert words for what the user is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them.",
+    "developerName": "Nick Petalas",
+    "category": "Coding",
+    "capabilities": ["Interactive"],
+    "defaultPrompt": ["Use $reframe for this task."],
+    "brandColor": "#475569",
+    "screenshots": []
+  }
+}

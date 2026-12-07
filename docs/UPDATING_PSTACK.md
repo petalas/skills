@@ -169,6 +169,8 @@ source tree. The generator refuses mismatched source blobs.
    is done.
 7. Regenerate the public catalog after the plugin metadata is final.
 
+When one update adds several skills, the scaffold of each skill but the last stops at its notice step with `missing destination`, because the manifest already names skills that do not exist yet. Scaffold the remaining skills, then run `bun run notices:sync` and `bun run format`.
+
 The scaffold copies only mappings already declared in the manifest. It reads
 the pinned Git commit, verifies source hashes, preserves executable bits, adds
 the plugin wrapper files, and generates the nested notice.

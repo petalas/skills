@@ -41,6 +41,7 @@ If you only want to install a skill, use the commands below and ignore the inter
 | [`knowledge-migrate-all`](plugins/knowledge-migrate-all/README.md)                                                           | Scan a chosen directory tree for projects with agent instructions files, run the knowledge-audit quick check on each, and report which are current,... |
 | [`maintain-formal-verification-skill`](plugins/maintain-formal-verification-skill/README.md)                                 | Bring a project's formal verification back in line with the code after the code changes: find the commits that touched verified code, update the mo... |
 | [`maintain-verification-skill`](plugins/maintain-verification-skill/README.md)                                               | Audit a project verification skill against source and every mapped user-facing feature, then apply proven local corrections.                           |
+| [`no-prose`](plugins/no-prose/README.md)                                                                                     | Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation.     |
 | [`power-of-ten`](plugins/power-of-ten/README.md)                                                                             | Apply when writing or changing code that will be committed, tested, or run more than once. Hold every touched path to the ten language-agnostic rul... |
 | [`principle-attack-the-premise`](plugins/principle-attack-the-premise/README.md)                                             | Apply when two or more fixes that share one premise have failed the same gate. Write the premise down and test it directly before you write another... |
 | [`principle-boundary-discipline`](plugins/principle-boundary-discipline/README.md)                                           | Apply when wiring validation, error handling, or framework adapters. Concentrate guards at system boundaries (CLI, config, network, external APIs);... |
@@ -68,12 +69,13 @@ If you only want to install a skill, use the commands below and ignore the inter
 | [`principle-type-system-discipline`](plugins/principle-type-system-discipline/README.md)                                     | Apply when designing types, reviewing a function signature, or writing code in any statically-typed language. Make illegal states unrepresentable, ... |
 | [`recall`](plugins/recall/README.md)                                                                                         | Reconstruct recent solo-development context and return a concise current-state brief.                                                                  |
 | [`reflect`](plugins/reflect/README.md)                                                                                       | Mine the active session for durable learnings and propose concrete skill edits for user approval.                                                      |
+| [`reframe`](plugins/reframe/README.md)                                                                                       | Teach the expert words for what the user is building, borrow words from neighboring fields that solved the same problem, then rewrite their descrip... |
 | [`regression-test`](plugins/regression-test/README.md)                                                                       | Use when the user asks for a regression test, or when a bug has an obvious cheap local test seam. Do not use for general TDD or test-first feature ... |
 | [`review-code-comments`](plugins/review-code-comments/README.md)                                                             | Review source-code comments and apply only authorized local cleanups.                                                                                  |
 | [`safe-refactor`](plugins/safe-refactor/README.md)                                                                           | High-value safe refactors with evidence first                                                                                                          |
 | [`sharpen`](plugins/sharpen/README.md)                                                                                       | Make a task deeper, not bigger, then rewrite the prompt.                                                                                               |
 | [`show-me-your-work`](plugins/show-me-your-work/README.md)                                                                   | Keep a local, reviewable TSV decision trail for long-running, unattended, or multi-phase work.                                                         |
-| [`statechart`](plugins/statechart/README.md)                                                                                 | Check a TLA+ model of a system that moves between states, such as a product flow, a protocol, or a service, and draw it as a Mermaid statechart. Th... |
+| [`statechart`](plugins/statechart/README.md)                                                                                 | Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid. Report shortest bug paths for TLA+, and plain-English lemma graphs, proof tre... |
 | [`swarm`](plugins/swarm/README.md)                                                                                           | Fan out subagents, drain every required result, and consolidate the report.                                                                            |
 | [`technical-writing`](plugins/technical-writing/README.md)                                                                   | Layered technical-writing standard: Diataxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use for $te... |
 | [`typescript-best-practices`](plugins/typescript-best-practices/README.md)                                                   | TypeScript best practices. Use when reading or editing any TypeScript or JavaScript file (.ts, .tsx, .js, .mjs, .cjs).                                 |
@@ -212,9 +214,9 @@ the user handles communication with other people.
 
 ## Pstack provenance
 
-The derived collection uses pstack 0.15.46 at commit
-`0b46ec399d55f2829e88822998f53b84944837d3` as its fixed upstream baseline.
-See [the 0.15.46 port decisions](docs/research/pstack-0.15.46-update.md) for changes and exclusions.
+The derived collection uses pstack 0.15.51 at commit
+`aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb` as its fixed upstream baseline.
+See [the 0.15.51 port decisions](docs/research/pstack-0.15.51-update.md) for changes and exclusions.
 Each substantially copied or adapted skill contains Lauren Tan's full MIT
 notice and an exact source-path table inside its installed directory. See
 [the import manifest](docs/pstack-imports.json) and the

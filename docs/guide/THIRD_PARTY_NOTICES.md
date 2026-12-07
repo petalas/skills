@@ -1,6 +1,6 @@
 # Third-party notices
 
-The solo developer workflow guide is adapted from the pstack guide at commit `0b46ec399d55f2829e88822998f53b84944837d3`.
+The solo developer workflow guide is adapted from the pstack guide at commit `aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb`.
 
 ## Source mapping
 

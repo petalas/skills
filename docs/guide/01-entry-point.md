@@ -45,7 +45,7 @@ Read this report. Restate the underlying issue in your own words, in plain langu
 
 A misreading shows up in the restatement, before any code exists. Correct it there, and it costs you one message instead of one wrong fix.
 
-Two optional skills do this on request. [`in-your-own-words`](../../plugins/in-your-own-words/README.md) plays back your goal and the problem you are solving. [`sharpen`](../../plugins/sharpen/README.md) asks what a top professional would do that you did not ask for, the rawest material, the methods and tools, and what would show the result is right, then rewrites your prompt for you to send. The rewrite asks the agent to prototype any choice an experiment can settle and leaves product and preference choices to you. Without them, the plain prompt above does the same job.
+Three optional skills help on request. [`in-your-own-words`](../../plugins/in-your-own-words/README.md) plays back your goal and the problem you are solving. [`reframe`](../../plugins/reframe/README.md) teaches the expert words for what you are building when you cannot name it, then rewrites your description with them. [`sharpen`](../../plugins/sharpen/README.md) asks what a top professional would do that you did not ask for, the rawest material, the methods and tools, and what would show the result is right, then rewrites your prompt for you to send. The rewrite asks the agent to prototype any choice an experiment can settle and leaves product and preference choices to you. Without them, the plain prompt above covers the restatement.
 
 ## Invoke a focused skill when the route is obvious
 

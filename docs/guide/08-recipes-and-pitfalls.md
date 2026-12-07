@@ -26,6 +26,14 @@ Use sharpen: migrate the settings page to the new form library.
 
 [`sharpen`](../../plugins/sharpen/README.md) makes the task deeper, not bigger. It names what a top professional would do that you did not ask for, the rawest material they would start from, their methods and tools, and what other than you or the agent would show the result is right. Then it rewrites your prompt to ask for exactly that and stops. The rewrite asks the agent to prototype any choice an experiment can settle and recommend an option from what it observed, and leaves product and preference choices to you. Read the rewrite and send it.
 
+## Find the words for what you are building
+
+```text
+Use reframe: the settings page saves some fields right away and others only on submit, and people lose edits.
+```
+
+[`reframe`](../../plugins/reframe/README.md) starts from your files and your own words. When they could describe more than one problem, it lists the two or three it could be, with the sign that tells each apart, and picks the likeliest. It gives 8 to 12 expert terms, ranked by how much each would change what you build. Each term comes with the part of your description it names, a real project that uses it, with the link checked, and what it lets you ask an agent for. It borrows terms from 2 or 3 neighboring fields and says where each analogy breaks. Then it rewrites your description with the new words. Send the rewrite, or run `sharpen` on it.
+
 ## Investigate before fixing
 
 ```text
@@ -101,6 +109,16 @@ Use correct. Agents keep adding new config flags without registering them in the
 ```
 
 [`correct`](../../plugins/correct/README.md) fixes the repository at the highest level that works: architecture, then types or a lint, then a test, with docs last. It proves each new check fails on a real past mistake. It commits only when you authorize commits. Otherwise it leaves the changes for you to review.
+
+## Prune agent-facing prose
+
+```text
+Use no-prose on this repository.
+```
+
+[`no-prose`](../../plugins/no-prose/README.md) audits the agent-facing markdown in scope: agent instruction files, rules, skills, and architecture docs. It deletes claims that code or an existing check already enforces, and turns mechanically enforceable claims into types, lints, or tests. It keeps operational, security, and policy rules until real enforcing code passes. If prose survives, it compares the full, domain-only, and minimal instruction sets in blinded runs and deletes any text that misses a prune rule fixed before the runs.
+
+`correct` and `no-prose` split the work. `correct` starts from mistakes agents keep repeating and encodes the fixes. `no-prose` starts from the existing docs, rules, and skills.
 
 ## Keep a run honest while away
 

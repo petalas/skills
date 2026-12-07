@@ -5,8 +5,8 @@
 This skill includes material copied or adapted from pstack.
 
 - Repository: https://github.com/cursor/plugins
-- Source commit: 0b46ec399d55f2829e88822998f53b84944837d3
-- Source subtree: https://github.com/cursor/plugins/tree/0b46ec399d55f2829e88822998f53b84944837d3/pstack
+- Source commit: aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb
+- Source subtree: https://github.com/cursor/plugins/tree/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack
 - Source-to-installed-file mappings:
 
 - `skills/principle-guard-the-context-window/SKILL.md` -> `SKILL.md` (modified)
